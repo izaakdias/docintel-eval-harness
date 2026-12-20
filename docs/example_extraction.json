@@ -1,0 +1,230 @@
+{
+  "document": {
+    "pages": 4,
+    "ocr_used": false,
+    "ocr_backend": "none"
+  },
+  "record": {
+    "doc_id": "contract_01",
+    "doc_type": "contract",
+    "extractor": "v1_grounded",
+    "fields": {
+      "contract_id": {
+        "value": "MSA-2026-1064",
+        "evidence": {
+          "page": 1,
+          "section": "1. Key Terms",
+          "snippet": "Contract ID: MSA-2026-1064",
+          "bbox": [
+            60.0,
+            195.2,
+            351.5,
+            205.7
+          ],
+          "verified": true,
+          "gate_note": "snippet found on cited page"
+        },
+        "status": "extracted",
+        "source_kind": "kv",
+        "note": null
+      },
+      "vendor_name": {
+        "value": "Northwind Systems Ltd",
+        "evidence": {
+          "page": 1,
+          "section": "1. Key Terms",
+          "snippet": "Vendor: Northwind Systems Ltd",
+          "bbox": [
+            60.0,
+            213.2,
+            383.0,
+            223.7
+          ],
+          "verified": true,
+          "gate_note": "snippet found on cited page"
+        },
+        "status": "extracted",
+        "source_kind": "kv",
+        "note": null
+      },
+      "customer_name": {
+        "value": "Cascade Ports Corporation",
+        "evidence": {
+          "page": 1,
+          "section": "1. Key Terms",
+          "snippet": "Customer: Cascade Ports Corporation",
+          "bbox": [
+            60.0,
+            231.2,
+            401.6,
+            241.7
+          ],
+          "verified": true,
+          "gate_note": "snippet found on cited page"
+        },
+        "status": "extracted",
+        "source_kind": "kv",
+        "note": null
+      },
+      "effective_date": {
+        "value": "2026-01-05",
+        "evidence": {
+          "page": 1,
+          "section": "1. Key Terms",
+          "snippet": "Effective Date: 5 January 2026",
+          "bbox": [
+            60.0,
+            249.2,
+            347.4,
+            259.7
+          ],
+          "verified": true,
+          "gate_note": "snippet found on cited page"
+        },
+        "status": "extracted",
+        "source_kind": "kv",
+        "note": null
+      },
+      "governing_law": {
+        "value": "England and Wales",
+        "evidence": {
+          "page": 1,
+          "section": "1. Key Terms",
+          "snippet": "Governing Law: England and Wales",
+          "bbox": [
+            60.0,
+            267.2,
+            366.0,
+            277.7
+          ],
+          "verified": true,
+          "gate_note": "snippet found on cited page"
+        },
+        "status": "extracted",
+        "source_kind": "kv",
+        "note": null
+      },
+      "termination_notice_days": {
+        "value": "45",
+        "evidence": {
+          "page": 3,
+          "section": "7. Amendments",
+          "snippet": "- The Termination Notice is changed from 90 days to 45 days.",
+          "bbox": [
+            60.0,
+            575.6,
+            347.1,
+            586.1
+          ],
+          "verified": true,
+          "gate_note": "snippet found on cited page"
+        },
+        "status": "extracted",
+        "source_kind": "amendment",
+        "note": "amendment overrides earlier value '90' -> '45'"
+      },
+      "contract_value": {
+        "value": "136446.36",
+        "evidence": {
+          "page": 3,
+          "section": "7. Amendments",
+          "snippet": "- The Contract Value is revised from USD 127,466.68 to USD 136,446.36.",
+          "bbox": [
+            60.0,
+            594.1,
+            403.7,
+            604.6
+          ],
+          "verified": true,
+          "gate_note": "snippet found on cited page"
+        },
+        "status": "extracted",
+        "source_kind": "amendment",
+        "note": "amendment overrides earlier value '127466.68' -> '136446.36'"
+      },
+      "currency": {
+        "value": "USD",
+        "evidence": {
+          "page": 1,
+          "section": "1. Key Terms",
+          "snippet": "Currency: USD",
+          "bbox": [
+            60.0,
+            357.2,
+            297.2,
+            367.7
+          ],
+          "verified": true,
+          "gate_note": "snippet found on cited page"
+        },
+        "status": "extracted",
+        "source_kind": "kv",
+        "note": null
+      }
+    },
+    "tables": {
+      "line_items": {
+        "found": true,
+        "columns": [
+          "description",
+          "qty",
+          "unit_price",
+          "amount"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Field hardware maintenance kit",
+              "5",
+              "3850.68",
+              "19253.40"
+            ],
+            "page": 2,
+            "section": "4. Fees and Invoicing",
+            "verified": true
+          },
+          {
+            "cells": [
+              "Monthly platform licence and hosting",
+              "8",
+              "9654.71",
+              "77237.68"
+            ],
+            "page": 2,
+            "section": "4. Fees and Invoicing",
+            "verified": true
+          },
+          {
+            "cells": [
+              "Priority support retainer",
+              "4",
+              "3466.83",
+              "13867.32"
+            ],
+            "page": 2,
+            "section": "4. Fees and Invoicing",
+            "verified": true
+          },
+          {
+            "cells": [
+              "On-site commissioning and training",
+              "9",
+              "1900.92",
+              "17108.28"
+            ],
+            "page": 3,
+            "section": "4. Fees and Invoicing",
+            "verified": true
+          }
+        ]
+      }
+    },
+    "latency_ms": 2.353,
+    "meta": {
+      "pages": 4,
+      "ocr_used": false,
+      "ocr_backend": "none",
+      "gate": true
+    }
+  }
+}

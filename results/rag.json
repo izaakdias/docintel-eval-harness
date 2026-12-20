@@ -1,0 +1,5311 @@
+{
+  "corpus": {
+    "manual": "technical_manual.pdf",
+    "chunks": 521,
+    "vocab": 1842,
+    "lsa_dim": 64,
+    "rrf_dense_weight": 0.5,
+    "chunk_build_ms": 189.6,
+    "index_build_ms": 141.5,
+    "pages": 401
+  },
+  "qa": {
+    "total": 77,
+    "evaluated": 77,
+    "missing_gold": 0,
+    "by_kind": {
+      "chapter_threshold": 12,
+      "collision": 20,
+      "fact": 45
+    }
+  },
+  "configs": [
+    "bm25",
+    "dense_lsa",
+    "hybrid_rrf",
+    "hybrid_rerank"
+  ],
+  "results": {
+    "bm25": {
+      "recall@5": 0.8468,
+      "recall@10": 0.8554,
+      "mrr": 0.829,
+      "ndcg@10": 0.8296,
+      "latency_ms_mean": 0.76
+    },
+    "dense_lsa": {
+      "recall@5": 0.7143,
+      "recall@10": 0.7792,
+      "mrr": 0.7364,
+      "ndcg@10": 0.7164,
+      "latency_ms_mean": 0.16
+    },
+    "hybrid_rrf": {
+      "recall@5": 0.8182,
+      "recall@10": 0.8403,
+      "mrr": 0.8083,
+      "ndcg@10": 0.7994,
+      "latency_ms_mean": 0.92
+    },
+    "hybrid_rerank": {
+      "recall@5": 0.8489,
+      "recall@10": 0.8554,
+      "mrr": 0.8436,
+      "ndcg@10": 0.8421,
+      "latency_ms_mean": 3.61
+    }
+  },
+  "by_kind": {
+    "chapter_threshold": {
+      "bm25": {
+        "recall@5": 0.0167,
+        "recall@10": 0.0722,
+        "mrr": 0.0695,
+        "ndcg@10": 0.042,
+        "latency_ms_mean": 0.91
+      },
+      "dense_lsa": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr": 0.0146,
+        "ndcg@10": 0.0,
+        "latency_ms_mean": 0.16
+      },
+      "hybrid_rrf": {
+        "recall@5": 0.0,
+        "recall@10": 0.0167,
+        "mrr": 0.0405,
+        "ndcg@10": 0.0094,
+        "latency_ms_mean": 1.07
+      },
+      "hybrid_rerank": {
+        "recall@5": 0.0306,
+        "recall@10": 0.0722,
+        "mrr": 0.0796,
+        "ndcg@10": 0.0449,
+        "latency_ms_mean": 3.96
+      }
+    },
+    "collision": {
+      "bm25": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.9,
+        "ndcg@10": 0.9186,
+        "latency_ms_mean": 0.91
+      },
+      "dense_lsa": {
+        "recall@5": 0.55,
+        "recall@10": 0.75,
+        "mrr": 0.6708,
+        "ndcg@10": 0.5802,
+        "latency_ms_mean": 0.16
+      },
+      "hybrid_rrf": {
+        "recall@5": 0.9,
+        "recall@10": 0.975,
+        "mrr": 0.8625,
+        "ndcg@10": 0.8405,
+        "latency_ms_mean": 1.06
+      },
+      "hybrid_rerank": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.95,
+        "ndcg@10": 0.9653,
+        "latency_ms_mean": 4.24
+      }
+    },
+    "fact": {
+      "bm25": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "latency_ms_mean": 0.65
+      },
+      "dense_lsa": {
+        "recall@5": 0.9778,
+        "recall@10": 1.0,
+        "mrr": 0.958,
+        "ndcg@10": 0.9681,
+        "latency_ms_mean": 0.16
+      },
+      "hybrid_rrf": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.9889,
+        "ndcg@10": 0.9918,
+        "latency_ms_mean": 0.81
+      },
+      "hybrid_rerank": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "latency_ms_mean": 3.24
+      }
+    }
+  },
+  "per_query": [
+    {
+      "id": "q001",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0388",
+            "technical_manual#c0376",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 0.8237079891841859
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0388",
+            "technical_manual#c0174",
+            "technical_manual#c0020",
+            "technical_manual#c0192",
+            "technical_manual#c0201"
+          ],
+          "times_ms": 0.3515839925967157
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0388",
+            "technical_manual#c0272",
+            "technical_manual#c0292",
+            "technical_manual#c0107",
+            "technical_manual#c0250"
+          ],
+          "times_ms": 1.1752919817809016
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0388",
+            "technical_manual#c0022",
+            "technical_manual#c0070",
+            "technical_manual#c0098",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 3.7576249742414802
+        }
+      }
+    },
+    {
+      "id": "q002",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0489",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179",
+            "technical_manual#c0182"
+          ],
+          "times_ms": 0.548374984646216
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.6309,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0182",
+            "technical_manual#c0489",
+            "technical_manual#c0302",
+            "technical_manual#c0258",
+            "technical_manual#c0199"
+          ],
+          "times_ms": 0.15291600720956922
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0489",
+            "technical_manual#c0182",
+            "technical_manual#c0070",
+            "technical_manual#c0179",
+            "technical_manual#c0098"
+          ],
+          "times_ms": 0.7012909918557853
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0489",
+            "technical_manual#c0490",
+            "technical_manual#c0022",
+            "technical_manual#c0098",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 2.6978749956469983
+        }
+      }
+    },
+    {
+      "id": "q003",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0254",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179",
+            "technical_manual#c0182"
+          ],
+          "times_ms": 0.7191669719759375
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0254",
+            "technical_manual#c0297",
+            "technical_manual#c0154",
+            "technical_manual#c0193",
+            "technical_manual#c0159"
+          ],
+          "times_ms": 0.1501660153735429
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0254",
+            "technical_manual#c0376",
+            "technical_manual#c0179",
+            "technical_manual#c0335",
+            "technical_manual#c0193"
+          ],
+          "times_ms": 0.8693329873494804
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0254",
+            "technical_manual#c0017",
+            "technical_manual#c0022",
+            "technical_manual#c0024",
+            "technical_manual#c0061"
+          ],
+          "times_ms": 3.3329579746350646
+        }
+      }
+    },
+    {
+      "id": "q004",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0312",
+            "technical_manual#c0439",
+            "technical_manual#c0353",
+            "technical_manual#c0302",
+            "technical_manual#c0058"
+          ],
+          "times_ms": 0.8416660130023956
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0312",
+            "technical_manual#c0186",
+            "technical_manual#c0315",
+            "technical_manual#c0432",
+            "technical_manual#c0044"
+          ],
+          "times_ms": 0.14783398364670575
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0312",
+            "technical_manual#c0439",
+            "technical_manual#c0353",
+            "technical_manual#c0186",
+            "technical_manual#c0302"
+          ],
+          "times_ms": 0.9894999966491014
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0312",
+            "technical_manual#c0016",
+            "technical_manual#c0021",
+            "technical_manual#c0044",
+            "technical_manual#c0058"
+          ],
+          "times_ms": 3.90700000571087
+        }
+      }
+    },
+    {
+      "id": "q005",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0124",
+            "technical_manual#c0027",
+            "technical_manual#c0222",
+            "technical_manual#c0417",
+            "technical_manual#c0317"
+          ],
+          "times_ms": 0.3613749868236482
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0124",
+            "technical_manual#c0335",
+            "technical_manual#c0120",
+            "technical_manual#c0061",
+            "technical_manual#c0109"
+          ],
+          "times_ms": 0.15720800729468465
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0124",
+            "technical_manual#c0335",
+            "technical_manual#c0061",
+            "technical_manual#c0214",
+            "technical_manual#c0120"
+          ],
+          "times_ms": 0.5185829941183329
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0124",
+            "technical_manual#c0027",
+            "technical_manual#c0222",
+            "technical_manual#c0417",
+            "technical_manual#c0007"
+          ],
+          "times_ms": 2.2021670010872185
+        }
+      }
+    },
+    {
+      "id": "q006",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0220",
+            "technical_manual#c0027",
+            "technical_manual#c0222",
+            "technical_manual#c0417",
+            "technical_manual#c0317"
+          ],
+          "times_ms": 0.326832989230752
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0220",
+            "technical_manual#c0317",
+            "technical_manual#c0397",
+            "technical_manual#c0347",
+            "technical_manual#c0293"
+          ],
+          "times_ms": 0.14454199117608368
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0220",
+            "technical_manual#c0317",
+            "technical_manual#c0007",
+            "technical_manual#c0214",
+            "technical_manual#c0397"
+          ],
+          "times_ms": 0.4713749804068357
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0220",
+            "technical_manual#c0027",
+            "technical_manual#c0222",
+            "technical_manual#c0417",
+            "technical_manual#c0007"
+          ],
+          "times_ms": 2.1790830069221556
+        }
+      }
+    },
+    {
+      "id": "q007",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0488",
+            "technical_manual#c0431",
+            "technical_manual#c0132",
+            "technical_manual#c0150",
+            "technical_manual#c0266"
+          ],
+          "times_ms": 0.6231660081539303
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0488",
+            "technical_manual#c0192",
+            "technical_manual#c0024",
+            "technical_manual#c0010",
+            "technical_manual#c0295"
+          ],
+          "times_ms": 0.1493339950684458
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0488",
+            "technical_manual#c0431",
+            "technical_manual#c0406",
+            "technical_manual#c0024",
+            "technical_manual#c0266"
+          ],
+          "times_ms": 0.7725000032223761
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0488",
+            "technical_manual#c0024",
+            "technical_manual#c0047",
+            "technical_manual#c0050",
+            "technical_manual#c0065"
+          ],
+          "times_ms": 3.210082999430597
+        }
+      }
+    },
+    {
+      "id": "q008",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0434",
+            "technical_manual#c0267",
+            "technical_manual#c0250",
+            "technical_manual#c0387",
+            "technical_manual#c0060"
+          ],
+          "times_ms": 0.716707989340648
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0434",
+            "technical_manual#c0044",
+            "technical_manual#c0008",
+            "technical_manual#c0228",
+            "technical_manual#c0193"
+          ],
+          "times_ms": 0.17479201778769493
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0434",
+            "technical_manual#c0109",
+            "technical_manual#c0158",
+            "technical_manual#c0211",
+            "technical_manual#c0250"
+          ],
+          "times_ms": 0.891500007128343
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0434",
+            "technical_manual#c0002",
+            "technical_manual#c0054",
+            "technical_manual#c0060",
+            "technical_manual#c0062"
+          ],
+          "times_ms": 3.4039579913951457
+        }
+      }
+    },
+    {
+      "id": "q009",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0047",
+            "technical_manual#c0267",
+            "technical_manual#c0250",
+            "technical_manual#c0387",
+            "technical_manual#c0060"
+          ],
+          "times_ms": 0.5698750028386712
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0047",
+            "technical_manual#c0212",
+            "technical_manual#c0002",
+            "technical_manual#c0194",
+            "technical_manual#c0050"
+          ],
+          "times_ms": 0.149500003317371
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0047",
+            "technical_manual#c0250",
+            "technical_manual#c0158",
+            "technical_manual#c0002",
+            "technical_manual#c0511"
+          ],
+          "times_ms": 0.7193750061560422
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0047",
+            "technical_manual#c0002",
+            "technical_manual#c0050",
+            "technical_manual#c0054",
+            "technical_manual#c0060"
+          ],
+          "times_ms": 3.150458011077717
+        }
+      }
+    },
+    {
+      "id": "q010",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0247",
+            "technical_manual#c0431",
+            "technical_manual#c0132",
+            "technical_manual#c0150",
+            "technical_manual#c0266"
+          ],
+          "times_ms": 0.5955829983577132
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0247",
+            "technical_manual#c0266",
+            "technical_manual#c0493",
+            "technical_manual#c0054",
+            "technical_manual#c0115"
+          ],
+          "times_ms": 0.14883402036502957
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0247",
+            "technical_manual#c0266",
+            "technical_manual#c0150",
+            "technical_manual#c0096",
+            "technical_manual#c0204"
+          ],
+          "times_ms": 0.7444170187227428
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0247",
+            "technical_manual#c0065",
+            "technical_manual#c0071",
+            "technical_manual#c0083",
+            "technical_manual#c0096"
+          ],
+          "times_ms": 3.3873330103233457
+        }
+      }
+    },
+    {
+      "id": "q011",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0516",
+            "technical_manual#c0049",
+            "technical_manual#c0403",
+            "technical_manual#c0359",
+            "technical_manual#c0429"
+          ],
+          "times_ms": 0.6379999977070838
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0516",
+            "technical_manual#c0239",
+            "technical_manual#c0242",
+            "technical_manual#c0049",
+            "technical_manual#c0449"
+          ],
+          "times_ms": 0.1488330017309636
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0516",
+            "technical_manual#c0049",
+            "technical_manual#c0403",
+            "technical_manual#c0268",
+            "technical_manual#c0359"
+          ],
+          "times_ms": 0.7868329994380474
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0516",
+            "technical_manual#c0030",
+            "technical_manual#c0045",
+            "technical_manual#c0049",
+            "technical_manual#c0075"
+          ],
+          "times_ms": 3.067832993110642
+        }
+      }
+    },
+    {
+      "id": "q012",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0010",
+            "technical_manual#c0376",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 0.6199170020408928
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0010",
+            "technical_manual#c0351",
+            "technical_manual#c0488",
+            "technical_manual#c0280",
+            "technical_manual#c0194"
+          ],
+          "times_ms": 0.1482499937992543
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0010",
+            "technical_manual#c0182",
+            "technical_manual#c0194",
+            "technical_manual#c0517",
+            "technical_manual#c0376"
+          ],
+          "times_ms": 0.7681669958401471
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0010",
+            "technical_manual#c0022",
+            "technical_manual#c0024",
+            "technical_manual#c0070",
+            "technical_manual#c0098"
+          ],
+          "times_ms": 3.5593329812400043
+        }
+      }
+    },
+    {
+      "id": "q013",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0273",
+            "technical_manual#c0267",
+            "technical_manual#c0250",
+            "technical_manual#c0387",
+            "technical_manual#c0060"
+          ],
+          "times_ms": 0.941083999350667
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0273",
+            "technical_manual#c0389",
+            "technical_manual#c0281",
+            "technical_manual#c0206",
+            "technical_manual#c0093"
+          ],
+          "times_ms": 0.1750410010572523
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0273",
+            "technical_manual#c0109",
+            "technical_manual#c0093",
+            "technical_manual#c0336",
+            "technical_manual#c0158"
+          ],
+          "times_ms": 1.1161250004079193
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0273",
+            "technical_manual#c0018",
+            "technical_manual#c0054",
+            "technical_manual#c0060",
+            "technical_manual#c0062"
+          ],
+          "times_ms": 4.083959007402882
+        }
+      }
+    },
+    {
+      "id": "q014",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0376",
+            "technical_manual#c0431",
+            "technical_manual#c0132",
+            "technical_manual#c0150",
+            "technical_manual#c0266"
+          ],
+          "times_ms": 0.8106250024866313
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0376",
+            "technical_manual#c0154",
+            "technical_manual#c0044",
+            "technical_manual#c0151",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 0.15012500807642937
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0376",
+            "technical_manual#c0151",
+            "technical_manual#c0353",
+            "technical_manual#c0446",
+            "technical_manual#c0406"
+          ],
+          "times_ms": 0.9607500105630606
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0376",
+            "technical_manual#c0044",
+            "technical_manual#c0065",
+            "technical_manual#c0083",
+            "technical_manual#c0132"
+          ],
+          "times_ms": 3.336416993988678
+        }
+      }
+    },
+    {
+      "id": "q015",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0114",
+            "technical_manual#c0439",
+            "technical_manual#c0353",
+            "technical_manual#c0302",
+            "technical_manual#c0058"
+          ],
+          "times_ms": 0.8807090052869171
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 1.0,
+          "mrr": 0.1111,
+          "ndcg@10": 0.301,
+          "first_gold_rank": 9,
+          "top_ids": [
+            "technical_manual#c0471",
+            "technical_manual#c0243",
+            "technical_manual#c0408",
+            "technical_manual#c0439",
+            "technical_manual#c0186"
+          ],
+          "times_ms": 0.16241599223576486
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.6309,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0439",
+            "technical_manual#c0114",
+            "technical_manual#c0353",
+            "technical_manual#c0186",
+            "technical_manual#c0243"
+          ],
+          "times_ms": 1.043124997522682
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0114",
+            "technical_manual#c0016",
+            "technical_manual#c0044",
+            "technical_manual#c0050",
+            "technical_manual#c0058"
+          ],
+          "times_ms": 4.78774998919107
+        }
+      }
+    },
+    {
+      "id": "q016",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0368",
+            "technical_manual#c0439",
+            "technical_manual#c0302",
+            "technical_manual#c0058",
+            "technical_manual#c0186"
+          ],
+          "times_ms": 0.7875000010244548
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0368",
+            "technical_manual#c0016",
+            "technical_manual#c0021",
+            "technical_manual#c0100",
+            "technical_manual#c0047"
+          ],
+          "times_ms": 0.1650409831199795
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0368",
+            "technical_manual#c0302",
+            "technical_manual#c0513",
+            "technical_manual#c0439",
+            "technical_manual#c0355"
+          ],
+          "times_ms": 0.9525409841444343
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0368",
+            "technical_manual#c0007",
+            "technical_manual#c0016",
+            "technical_manual#c0021",
+            "technical_manual#c0047"
+          ],
+          "times_ms": 3.1998329795897007
+        }
+      }
+    },
+    {
+      "id": "q017",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0483",
+            "technical_manual#c0439",
+            "technical_manual#c0302",
+            "technical_manual#c0058",
+            "technical_manual#c0186"
+          ],
+          "times_ms": 0.621541024884209
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0483",
+            "technical_manual#c0219",
+            "technical_manual#c0164",
+            "technical_manual#c0141",
+            "technical_manual#c0058"
+          ],
+          "times_ms": 0.1553339825477451
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0483",
+            "technical_manual#c0058",
+            "technical_manual#c0302",
+            "technical_manual#c0489",
+            "technical_manual#c0186"
+          ],
+          "times_ms": 0.7768750074319541
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0483",
+            "technical_manual#c0007",
+            "technical_manual#c0016",
+            "technical_manual#c0025",
+            "technical_manual#c0058"
+          ],
+          "times_ms": 3.1499580072704703
+        }
+      }
+    },
+    {
+      "id": "q018",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0423",
+            "technical_manual#c0439",
+            "technical_manual#c0353",
+            "technical_manual#c0302",
+            "technical_manual#c0058"
+          ],
+          "times_ms": 0.8171660010702908
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.6309,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0290",
+            "technical_manual#c0423",
+            "technical_manual#c0439",
+            "technical_manual#c0315",
+            "technical_manual#c0312"
+          ],
+          "times_ms": 0.15029197675175965
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0423",
+            "technical_manual#c0439",
+            "technical_manual#c0186",
+            "technical_manual#c0353",
+            "technical_manual#c0302"
+          ],
+          "times_ms": 0.9674579778220505
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0423",
+            "technical_manual#c0044",
+            "technical_manual#c0050",
+            "technical_manual#c0058",
+            "technical_manual#c0071"
+          ],
+          "times_ms": 3.8394999864976853
+        }
+      }
+    },
+    {
+      "id": "q019",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0441",
+            "technical_manual#c0049",
+            "technical_manual#c0403",
+            "technical_manual#c0359",
+            "technical_manual#c0429"
+          ],
+          "times_ms": 0.6328329909592867
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0441",
+            "technical_manual#c0251",
+            "technical_manual#c0269",
+            "technical_manual#c0026",
+            "technical_manual#c0479"
+          ],
+          "times_ms": 0.15104201156646013
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0441",
+            "technical_manual#c0403",
+            "technical_manual#c0049",
+            "technical_manual#c0268",
+            "technical_manual#c0429"
+          ],
+          "times_ms": 0.7838750025257468
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0441",
+            "technical_manual#c0030",
+            "technical_manual#c0042",
+            "technical_manual#c0049",
+            "technical_manual#c0075"
+          ],
+          "times_ms": 3.073333005886525
+        }
+      }
+    },
+    {
+      "id": "q020",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0251",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179",
+            "technical_manual#c0182"
+          ],
+          "times_ms": 0.6814159860368818
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0251",
+            "technical_manual#c0070",
+            "technical_manual#c0441",
+            "technical_manual#c0387",
+            "technical_manual#c0285"
+          ],
+          "times_ms": 0.14724998618476093
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0251",
+            "technical_manual#c0070",
+            "technical_manual#c0387",
+            "technical_manual#c0250",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 0.8286659722216427
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0251",
+            "technical_manual#c0005",
+            "technical_manual#c0022",
+            "technical_manual#c0061",
+            "technical_manual#c0070"
+          ],
+          "times_ms": 3.2992079795803875
+        }
+      }
+    },
+    {
+      "id": "q021",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0517",
+            "technical_manual#c0302",
+            "technical_manual#c0058",
+            "technical_manual#c0186",
+            "technical_manual#c0355"
+          ],
+          "times_ms": 0.6823750154580921
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0517",
+            "technical_manual#c0243",
+            "technical_manual#c0050",
+            "technical_manual#c0278",
+            "technical_manual#c0290"
+          ],
+          "times_ms": 0.14554199879057705
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0517",
+            "technical_manual#c0278",
+            "technical_manual#c0302",
+            "technical_manual#c0199",
+            "technical_manual#c0004"
+          ],
+          "times_ms": 0.8279170142486691
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0517",
+            "technical_manual#c0004",
+            "technical_manual#c0025",
+            "technical_manual#c0050",
+            "technical_manual#c0058"
+          ],
+          "times_ms": 3.4827500057872385
+        }
+      }
+    },
+    {
+      "id": "q022",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0163",
+            "technical_manual#c0267",
+            "technical_manual#c0250",
+            "technical_manual#c0387",
+            "technical_manual#c0060"
+          ],
+          "times_ms": 0.6300410022959113
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0163",
+            "technical_manual#c0177",
+            "technical_manual#c0418",
+            "technical_manual#c0122",
+            "technical_manual#c0421"
+          ],
+          "times_ms": 0.1448339899070561
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0163",
+            "technical_manual#c0383",
+            "technical_manual#c0267",
+            "technical_manual#c0336",
+            "technical_manual#c0361"
+          ],
+          "times_ms": 0.7748749922029674
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0163",
+            "technical_manual#c0002",
+            "technical_manual#c0054",
+            "technical_manual#c0060",
+            "technical_manual#c0062"
+          ],
+          "times_ms": 3.2199159904848784
+        }
+      }
+    },
+    {
+      "id": "q023",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0142",
+            "technical_manual#c0376",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 0.5905840080231428
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0142",
+            "technical_manual#c0135",
+            "technical_manual#c0330",
+            "technical_manual#c0216",
+            "technical_manual#c0269"
+          ],
+          "times_ms": 0.14433299656957388
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0142",
+            "technical_manual#c0310",
+            "technical_manual#c0107",
+            "technical_manual#c0442",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 0.7349170045927167
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0142",
+            "technical_manual#c0017",
+            "technical_manual#c0019",
+            "technical_manual#c0022",
+            "technical_manual#c0070"
+          ],
+          "times_ms": 3.128375014057383
+        }
+      }
+    },
+    {
+      "id": "q024",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0167",
+            "technical_manual#c0027",
+            "technical_manual#c0222",
+            "technical_manual#c0417",
+            "technical_manual#c0317"
+          ],
+          "times_ms": 0.36395800998434424
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0167",
+            "technical_manual#c0375",
+            "technical_manual#c0007",
+            "technical_manual#c0061",
+            "technical_manual#c0293"
+          ],
+          "times_ms": 0.1481669896747917
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0167",
+            "technical_manual#c0007",
+            "technical_manual#c0214",
+            "technical_manual#c0061",
+            "technical_manual#c0345"
+          ],
+          "times_ms": 0.5121249996591359
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0167",
+            "technical_manual#c0027",
+            "technical_manual#c0222",
+            "technical_manual#c0417",
+            "technical_manual#c0007"
+          ],
+          "times_ms": 2.1600000036414713
+        }
+      }
+    },
+    {
+      "id": "q025",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0037",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179",
+            "technical_manual#c0182"
+          ],
+          "times_ms": 0.44016598258167505
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0037",
+            "technical_manual#c0179",
+            "technical_manual#c0376",
+            "technical_manual#c0168",
+            "technical_manual#c0292"
+          ],
+          "times_ms": 0.14758401084691286
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0037",
+            "technical_manual#c0179",
+            "technical_manual#c0070",
+            "technical_manual#c0292",
+            "technical_manual#c0098"
+          ],
+          "times_ms": 0.5877499934285879
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0037",
+            "technical_manual#c0290",
+            "technical_manual#c0490",
+            "technical_manual#c0022",
+            "technical_manual#c0098"
+          ],
+          "times_ms": 2.51462499727495
+        }
+      }
+    },
+    {
+      "id": "q026",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0369",
+            "technical_manual#c0302",
+            "technical_manual#c0058",
+            "technical_manual#c0186",
+            "technical_manual#c0355"
+          ],
+          "times_ms": 0.6840419955551624
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0369",
+            "technical_manual#c0370",
+            "technical_manual#c0033",
+            "technical_manual#c0408",
+            "technical_manual#c0029"
+          ],
+          "times_ms": 0.15141701442189515
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0369",
+            "technical_manual#c0355",
+            "technical_manual#c0004",
+            "technical_manual#c0445",
+            "technical_manual#c0199"
+          ],
+          "times_ms": 0.8354590099770576
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0369",
+            "technical_manual#c0004",
+            "technical_manual#c0008",
+            "technical_manual#c0025",
+            "technical_manual#c0050"
+          ],
+          "times_ms": 3.58720900840126
+        }
+      }
+    },
+    {
+      "id": "q027",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0309",
+            "technical_manual#c0439",
+            "technical_manual#c0353",
+            "technical_manual#c0302",
+            "technical_manual#c0058"
+          ],
+          "times_ms": 0.7461250061169267
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0309",
+            "technical_manual#c0439",
+            "technical_manual#c0318",
+            "technical_manual#c0513",
+            "technical_manual#c0016"
+          ],
+          "times_ms": 0.1479579950682819
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0309",
+            "technical_manual#c0439",
+            "technical_manual#c0513",
+            "technical_manual#c0302",
+            "technical_manual#c0353"
+          ],
+          "times_ms": 0.8940830011852086
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0309",
+            "technical_manual#c0016",
+            "technical_manual#c0021",
+            "technical_manual#c0044",
+            "technical_manual#c0047"
+          ],
+          "times_ms": 3.728999989107251
+        }
+      }
+    },
+    {
+      "id": "q028",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0178",
+            "technical_manual#c0066",
+            "technical_manual#c0144",
+            "technical_manual#c0170",
+            "technical_manual#c0183"
+          ],
+          "times_ms": 0.5826670094393194
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0178",
+            "technical_manual#c0447",
+            "technical_manual#c0260",
+            "technical_manual#c0059",
+            "technical_manual#c0280"
+          ],
+          "times_ms": 0.14712498523294926
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0178",
+            "technical_manual#c0066",
+            "technical_manual#c0183",
+            "technical_manual#c0144",
+            "technical_manual#c0170"
+          ],
+          "times_ms": 0.7297919946722686
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0178",
+            "technical_manual#c0001",
+            "technical_manual#c0014",
+            "technical_manual#c0027",
+            "technical_manual#c0040"
+          ],
+          "times_ms": 2.7049170166719705
+        }
+      }
+    },
+    {
+      "id": "q029",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0075",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179",
+            "technical_manual#c0182"
+          ],
+          "times_ms": 0.4388329980429262
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0075",
+            "technical_manual#c0084",
+            "technical_manual#c0490",
+            "technical_manual#c0316",
+            "technical_manual#c0168"
+          ],
+          "times_ms": 0.14629200450144708
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0075",
+            "technical_manual#c0107",
+            "technical_manual#c0490",
+            "technical_manual#c0182",
+            "technical_manual#c0310"
+          ],
+          "times_ms": 0.5851250025443733
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0075",
+            "technical_manual#c0069",
+            "technical_manual#c0490",
+            "technical_manual#c0022",
+            "technical_manual#c0098"
+          ],
+          "times_ms": 2.5624579866416752
+        }
+      }
+    },
+    {
+      "id": "q030",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0022",
+            "technical_manual#c0267",
+            "technical_manual#c0250",
+            "technical_manual#c0387",
+            "technical_manual#c0060"
+          ],
+          "times_ms": 0.6182910001371056
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0022",
+            "technical_manual#c0281",
+            "technical_manual#c0172",
+            "technical_manual#c0103",
+            "technical_manual#c0420"
+          ],
+          "times_ms": 0.145500001963228
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0022",
+            "technical_manual#c0383",
+            "technical_manual#c0387",
+            "technical_manual#c0189",
+            "technical_manual#c0394"
+          ],
+          "times_ms": 0.7637910021003336
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0022",
+            "technical_manual#c0002",
+            "technical_manual#c0054",
+            "technical_manual#c0060",
+            "technical_manual#c0062"
+          ],
+          "times_ms": 3.16062499769032
+        }
+      }
+    },
+    {
+      "id": "q031",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0119",
+            "technical_manual#c0027",
+            "technical_manual#c0222",
+            "technical_manual#c0417",
+            "technical_manual#c0317"
+          ],
+          "times_ms": 0.3427499905228615
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0119",
+            "technical_manual#c0214",
+            "technical_manual#c0282",
+            "technical_manual#c0007",
+            "technical_manual#c0120"
+          ],
+          "times_ms": 0.14633400132879615
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0119",
+            "technical_manual#c0214",
+            "technical_manual#c0007",
+            "technical_manual#c0317",
+            "technical_manual#c0120"
+          ],
+          "times_ms": 0.48908399185165763
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0119",
+            "technical_manual#c0027",
+            "technical_manual#c0222",
+            "technical_manual#c0417",
+            "technical_manual#c0007"
+          ],
+          "times_ms": 2.1322919928934425
+        }
+      }
+    },
+    {
+      "id": "q032",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0043",
+            "technical_manual#c0066",
+            "technical_manual#c0144",
+            "technical_manual#c0170",
+            "technical_manual#c0183"
+          ],
+          "times_ms": 0.5603749887086451
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0043",
+            "technical_manual#c0018",
+            "technical_manual#c0237",
+            "technical_manual#c0039",
+            "technical_manual#c0325"
+          ],
+          "times_ms": 0.14770901179872453
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0043",
+            "technical_manual#c0183",
+            "technical_manual#c0066",
+            "technical_manual#c0170",
+            "technical_manual#c0144"
+          ],
+          "times_ms": 0.7080840005073696
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0043",
+            "technical_manual#c0001",
+            "technical_manual#c0014",
+            "technical_manual#c0027",
+            "technical_manual#c0040"
+          ],
+          "times_ms": 2.7512919914443046
+        }
+      }
+    },
+    {
+      "id": "q033",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0322",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179",
+            "technical_manual#c0182"
+          ],
+          "times_ms": 0.6723749975208193
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0322",
+            "technical_manual#c0464",
+            "technical_manual#c0067",
+            "technical_manual#c0231",
+            "technical_manual#c0152"
+          ],
+          "times_ms": 0.1547090068925172
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0322",
+            "technical_manual#c0098",
+            "technical_manual#c0272",
+            "technical_manual#c0182",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 0.8270840044133365
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0322",
+            "technical_manual#c0005",
+            "technical_manual#c0022",
+            "technical_manual#c0024",
+            "technical_manual#c0061"
+          ],
+          "times_ms": 3.2910839945543557
+        }
+      }
+    },
+    {
+      "id": "q034",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0003",
+            "technical_manual#c0267",
+            "technical_manual#c0250",
+            "technical_manual#c0387",
+            "technical_manual#c0060"
+          ],
+          "times_ms": 0.6276250060182065
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0003",
+            "technical_manual#c0348",
+            "technical_manual#c0415",
+            "technical_manual#c0193",
+            "technical_manual#c0314"
+          ],
+          "times_ms": 0.1493339950684458
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0003",
+            "technical_manual#c0060",
+            "technical_manual#c0356",
+            "technical_manual#c0361",
+            "technical_manual#c0250"
+          ],
+          "times_ms": 0.7769590010866523
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0003",
+            "technical_manual#c0507",
+            "technical_manual#c0054",
+            "technical_manual#c0060",
+            "technical_manual#c0062"
+          ],
+          "times_ms": 3.154542006086558
+        }
+      }
+    },
+    {
+      "id": "q035",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0025",
+            "technical_manual#c0066",
+            "technical_manual#c0144",
+            "technical_manual#c0170",
+            "technical_manual#c0183"
+          ],
+          "times_ms": 0.5655410059262067
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0025",
+            "technical_manual#c0279",
+            "technical_manual#c0011",
+            "technical_manual#c0257",
+            "technical_manual#c0241"
+          ],
+          "times_ms": 0.14533399371430278
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0025",
+            "technical_manual#c0066",
+            "technical_manual#c0170",
+            "technical_manual#c0261",
+            "technical_manual#c0365"
+          ],
+          "times_ms": 0.7108749996405095
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0025",
+            "technical_manual#c0001",
+            "technical_manual#c0014",
+            "technical_manual#c0027",
+            "technical_manual#c0040"
+          ],
+          "times_ms": 2.643290994456038
+        }
+      }
+    },
+    {
+      "id": "q036",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0293",
+            "technical_manual#c0431",
+            "technical_manual#c0132",
+            "technical_manual#c0150",
+            "technical_manual#c0266"
+          ],
+          "times_ms": 0.5908340099267662
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0293",
+            "technical_manual#c0077",
+            "technical_manual#c0364",
+            "technical_manual#c0413",
+            "technical_manual#c0446"
+          ],
+          "times_ms": 0.14433299656957388
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0293",
+            "technical_manual#c0353",
+            "technical_manual#c0204",
+            "technical_manual#c0446",
+            "technical_manual#c0132"
+          ],
+          "times_ms": 0.73516700649634
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0293",
+            "technical_manual#c0083",
+            "technical_manual#c0096",
+            "technical_manual#c0132",
+            "technical_manual#c0139"
+          ],
+          "times_ms": 3.448834002483636
+        }
+      }
+    },
+    {
+      "id": "q037",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0283",
+            "technical_manual#c0439",
+            "technical_manual#c0302",
+            "technical_manual#c0058",
+            "technical_manual#c0186"
+          ],
+          "times_ms": 0.7621250115334988
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0283",
+            "technical_manual#c0184",
+            "technical_manual#c0282",
+            "technical_manual#c0348",
+            "technical_manual#c0199"
+          ],
+          "times_ms": 0.15770801110193133
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0283",
+            "technical_manual#c0282",
+            "technical_manual#c0071",
+            "technical_manual#c0489",
+            "technical_manual#c0200"
+          ],
+          "times_ms": 0.9198330226354301
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0283",
+            "technical_manual#c0007",
+            "technical_manual#c0025",
+            "technical_manual#c0058",
+            "technical_manual#c0071"
+          ],
+          "times_ms": 3.1724580039735883
+        }
+      }
+    },
+    {
+      "id": "q038",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0473",
+            "technical_manual#c0439",
+            "technical_manual#c0302",
+            "technical_manual#c0058",
+            "technical_manual#c0186"
+          ],
+          "times_ms": 0.5176249833311886
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0473",
+            "technical_manual#c0232",
+            "technical_manual#c0056",
+            "technical_manual#c0048",
+            "technical_manual#c0112"
+          ],
+          "times_ms": 0.14575000386685133
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0473",
+            "technical_manual#c0186",
+            "technical_manual#c0232",
+            "technical_manual#c0513",
+            "technical_manual#c0312"
+          ],
+          "times_ms": 0.6633749871980399
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0473",
+            "technical_manual#c0007",
+            "technical_manual#c0025",
+            "technical_manual#c0058",
+            "technical_manual#c0071"
+          ],
+          "times_ms": 2.975499985041097
+        }
+      }
+    },
+    {
+      "id": "q039",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0354",
+            "technical_manual#c0066",
+            "technical_manual#c0144",
+            "technical_manual#c0170",
+            "technical_manual#c0183"
+          ],
+          "times_ms": 0.7362079923041165
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0354",
+            "technical_manual#c0145",
+            "technical_manual#c0304",
+            "technical_manual#c0011",
+            "technical_manual#c0248"
+          ],
+          "times_ms": 0.17333400319330394
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0354",
+            "technical_manual#c0066",
+            "technical_manual#c0170",
+            "technical_manual#c0261",
+            "technical_manual#c0365"
+          ],
+          "times_ms": 0.9095419954974204
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0354",
+            "technical_manual#c0001",
+            "technical_manual#c0014",
+            "technical_manual#c0027",
+            "technical_manual#c0040"
+          ],
+          "times_ms": 3.3884579897858202
+        }
+      }
+    },
+    {
+      "id": "q040",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0030",
+            "technical_manual#c0439",
+            "technical_manual#c0353",
+            "technical_manual#c0302",
+            "technical_manual#c0058"
+          ],
+          "times_ms": 0.9982500050682575
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0030",
+            "technical_manual#c0513",
+            "technical_manual#c0258",
+            "technical_manual#c0077",
+            "technical_manual#c0312"
+          ],
+          "times_ms": 0.17162499716505408
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0030",
+            "technical_manual#c0513",
+            "technical_manual#c0353",
+            "technical_manual#c0439",
+            "technical_manual#c0186"
+          ],
+          "times_ms": 1.1698750022333115
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0030",
+            "technical_manual#c0044",
+            "technical_manual#c0050",
+            "technical_manual#c0058",
+            "technical_manual#c0069"
+          ],
+          "times_ms": 4.35170900891535
+        }
+      }
+    },
+    {
+      "id": "q041",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0076",
+            "technical_manual#c0439",
+            "technical_manual#c0302",
+            "technical_manual#c0058",
+            "technical_manual#c0186"
+          ],
+          "times_ms": 0.703292025718838
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0076",
+            "technical_manual#c0249",
+            "technical_manual#c0215",
+            "technical_manual#c0332",
+            "technical_manual#c0282"
+          ],
+          "times_ms": 0.1634579966776073
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0076",
+            "technical_manual#c0282",
+            "technical_manual#c0434",
+            "technical_manual#c0439",
+            "technical_manual#c0355"
+          ],
+          "times_ms": 0.8667500223964453
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0076",
+            "technical_manual#c0007",
+            "technical_manual#c0025",
+            "technical_manual#c0058",
+            "technical_manual#c0072"
+          ],
+          "times_ms": 3.2814170117489994
+        }
+      }
+    },
+    {
+      "id": "q042",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0398",
+            "technical_manual#c0376",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 0.6864590104669333
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0398",
+            "technical_manual#c0321",
+            "technical_manual#c0054",
+            "technical_manual#c0514",
+            "technical_manual#c0473"
+          ],
+          "times_ms": 0.1926249824464321
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0398",
+            "technical_manual#c0182",
+            "technical_manual#c0250",
+            "technical_manual#c0292",
+            "technical_manual#c0223"
+          ],
+          "times_ms": 0.8790839929133654
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0398",
+            "technical_manual#c0022",
+            "technical_manual#c0054",
+            "technical_manual#c0070",
+            "technical_manual#c0098"
+          ],
+          "times_ms": 3.8072500028647482
+        }
+      }
+    },
+    {
+      "id": "q043",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0036",
+            "technical_manual#c0267",
+            "technical_manual#c0250",
+            "technical_manual#c0387",
+            "technical_manual#c0060"
+          ],
+          "times_ms": 0.661625002976507
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0036",
+            "technical_manual#c0289",
+            "technical_manual#c0078",
+            "technical_manual#c0164",
+            "technical_manual#c0509"
+          ],
+          "times_ms": 0.16104200039990246
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0036",
+            "technical_manual#c0078",
+            "technical_manual#c0500",
+            "technical_manual#c0250",
+            "technical_manual#c0387"
+          ],
+          "times_ms": 0.8226670033764094
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0036",
+            "technical_manual#c0016",
+            "technical_manual#c0054",
+            "technical_manual#c0060",
+            "technical_manual#c0062"
+          ],
+          "times_ms": 3.3156669815070927
+        }
+      }
+    },
+    {
+      "id": "q044",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0492",
+            "technical_manual#c0439",
+            "technical_manual#c0302",
+            "technical_manual#c0058",
+            "technical_manual#c0186"
+          ],
+          "times_ms": 0.595416990108788
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0492",
+            "technical_manual#c0324",
+            "technical_manual#c0375",
+            "technical_manual#c0231",
+            "technical_manual#c0245"
+          ],
+          "times_ms": 0.1488330017309636
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0492",
+            "technical_manual#c0245",
+            "technical_manual#c0203",
+            "technical_manual#c0081",
+            "technical_manual#c0305"
+          ],
+          "times_ms": 0.7442499918397516
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0492",
+            "technical_manual#c0007",
+            "technical_manual#c0025",
+            "technical_manual#c0058",
+            "technical_manual#c0072"
+          ],
+          "times_ms": 2.935333992354572
+        }
+      }
+    },
+    {
+      "id": "q045",
+      "kind": "fact",
+      "n_gold": 1,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0178",
+            "technical_manual#c0439",
+            "technical_manual#c0353",
+            "technical_manual#c0302",
+            "technical_manual#c0058"
+          ],
+          "times_ms": 0.9449589997529984
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0178",
+            "technical_manual#c0207",
+            "technical_manual#c0439",
+            "technical_manual#c0127",
+            "technical_manual#c0290"
+          ],
+          "times_ms": 0.18266600091010332
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0178",
+            "technical_manual#c0439",
+            "technical_manual#c0058",
+            "technical_manual#c0302",
+            "technical_manual#c0353"
+          ],
+          "times_ms": 1.1276250006631017
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0178",
+            "technical_manual#c0016",
+            "technical_manual#c0021",
+            "technical_manual#c0044",
+            "technical_manual#c0050"
+          ],
+          "times_ms": 4.3482090113684535
+        }
+      }
+    },
+    {
+      "id": "q046",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0291",
+            "technical_manual#c0268",
+            "technical_manual#c0125",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.9641659853514284
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8772,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0291",
+            "technical_manual#c0179",
+            "technical_manual#c0107",
+            "technical_manual#c0268",
+            "technical_manual#c0310"
+          ],
+          "times_ms": 0.15308399451896548
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0291",
+            "technical_manual#c0268",
+            "technical_manual#c0107",
+            "technical_manual#c0179",
+            "technical_manual#c0070"
+          ],
+          "times_ms": 1.1172499798703939
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0268",
+            "technical_manual#c0291",
+            "technical_manual#c0125",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.222457995638251
+        }
+      }
+    },
+    {
+      "id": "q047",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.6934,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0139",
+            "technical_manual#c0162",
+            "technical_manual#c0197",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.8462500118184835
+        },
+        "dense_lsa": {
+          "recall@5": 0.5,
+          "recall@10": 0.5,
+          "mrr": 0.5,
+          "ndcg@10": 0.3869,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0310",
+            "technical_manual#c0162",
+            "technical_manual#c0179",
+            "technical_manual#c0139",
+            "technical_manual#c0194"
+          ],
+          "times_ms": 0.14583300799131393
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.6509,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0139",
+            "technical_manual#c0162",
+            "technical_manual#c0179",
+            "technical_manual#c0197",
+            "technical_manual#c0310"
+          ],
+          "times_ms": 0.9920830198097974
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0162",
+            "technical_manual#c0197",
+            "technical_manual#c0139",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.6287080040201545
+        }
+      }
+    },
+    {
+      "id": "q048",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0189",
+            "technical_manual#c0266",
+            "technical_manual#c0173",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.9441250003874302
+        },
+        "dense_lsa": {
+          "recall@5": 0.5,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8066,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0189",
+            "technical_manual#c0292",
+            "technical_manual#c0022",
+            "technical_manual#c0272",
+            "technical_manual#c0168"
+          ],
+          "times_ms": 0.15879099373705685
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0189",
+            "technical_manual#c0266",
+            "technical_manual#c0107",
+            "technical_manual#c0292",
+            "technical_manual#c0098"
+          ],
+          "times_ms": 1.102915994124487
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0189",
+            "technical_manual#c0266",
+            "technical_manual#c0173",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.267874988727272
+        }
+      }
+    },
+    {
+      "id": "q049",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9197,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0107",
+            "technical_manual#c0187",
+            "technical_manual#c0439",
+            "technical_manual#c0070",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 0.9257920028176159
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8503,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0107",
+            "technical_manual#c0187",
+            "technical_manual#c0490",
+            "technical_manual#c0168",
+            "technical_manual#c0439"
+          ],
+          "times_ms": 0.15420798445120454
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9197,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0107",
+            "technical_manual#c0187",
+            "technical_manual#c0439",
+            "technical_manual#c0179",
+            "technical_manual#c0490"
+          ],
+          "times_ms": 1.0799999872688204
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9197,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0107",
+            "technical_manual#c0187",
+            "technical_manual#c0439",
+            "technical_manual#c0070",
+            "technical_manual#c0180"
+          ],
+          "times_ms": 4.199666989734396
+        }
+      }
+    },
+    {
+      "id": "q050",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0516",
+            "technical_manual#c0239",
+            "technical_manual#c0210",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.8895419887267053
+        },
+        "dense_lsa": {
+          "recall@5": 0.5,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.5641,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0490",
+            "technical_manual#c0239",
+            "technical_manual#c0107",
+            "technical_manual#c0387",
+            "technical_manual#c0070"
+          ],
+          "times_ms": 0.14966601156629622
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0239",
+            "technical_manual#c0516",
+            "technical_manual#c0107",
+            "technical_manual#c0070",
+            "technical_manual#c0182"
+          ],
+          "times_ms": 1.0392080002930015
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0516",
+            "technical_manual#c0239",
+            "technical_manual#c0210",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.090041999006644
+        }
+      }
+    },
+    {
+      "id": "q051",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9197,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0220",
+            "technical_manual#c0226",
+            "technical_manual#c0106",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.8738750184420496
+        },
+        "dense_lsa": {
+          "recall@5": 0.5,
+          "recall@10": 0.5,
+          "mrr": 0.2,
+          "ndcg@10": 0.2372,
+          "first_gold_rank": 5,
+          "top_ids": [
+            "technical_manual#c0022",
+            "technical_manual#c0386",
+            "technical_manual#c0394",
+            "technical_manual#c0315",
+            "technical_manual#c0106"
+          ],
+          "times_ms": 0.14679098967462778
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.6241,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0226",
+            "technical_manual#c0106",
+            "technical_manual#c0022",
+            "technical_manual#c0179",
+            "technical_manual#c0220"
+          ],
+          "times_ms": 1.0206660081166774
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0220",
+            "technical_manual#c0106",
+            "technical_manual#c0226",
+            "technical_manual#c0070",
+            "technical_manual#c0180"
+          ],
+          "times_ms": 4.099791025510058
+        }
+      }
+    },
+    {
+      "id": "q052",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0414",
+            "technical_manual#c0434",
+            "technical_manual#c0228",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.8965420129243284
+        },
+        "dense_lsa": {
+          "recall@5": 0.5,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8316,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0414",
+            "technical_manual#c0228",
+            "technical_manual#c0107",
+            "technical_manual#c0044",
+            "technical_manual#c0442"
+          ],
+          "times_ms": 0.14858299982734025
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9197,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0414",
+            "technical_manual#c0228",
+            "technical_manual#c0434",
+            "technical_manual#c0107",
+            "technical_manual#c0070"
+          ],
+          "times_ms": 1.0451250127516687
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0414",
+            "technical_manual#c0434",
+            "technical_manual#c0228",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.113458009669557
+        }
+      }
+    },
+    {
+      "id": "q053",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9197,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0492",
+            "technical_manual#c0231",
+            "technical_manual#c0289",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.8946669986471534
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.3333,
+          "ndcg@10": 0.5438,
+          "first_gold_rank": 3,
+          "top_ids": [
+            "technical_manual#c0179",
+            "technical_manual#c0231",
+            "technical_manual#c0492",
+            "technical_manual#c0324",
+            "technical_manual#c0289"
+          ],
+          "times_ms": 0.14579101116396487
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9197,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0492",
+            "technical_manual#c0231",
+            "technical_manual#c0289",
+            "technical_manual#c0179",
+            "technical_manual#c0070"
+          ],
+          "times_ms": 1.0404580098111182
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0492",
+            "technical_manual#c0289",
+            "technical_manual#c0231",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.058291990077123
+        }
+      }
+    },
+    {
+      "id": "q054",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0012",
+            "technical_manual#c0148",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 0.8997920085676014
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0909,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 11,
+          "top_ids": [
+            "technical_manual#c0022",
+            "technical_manual#c0387",
+            "technical_manual#c0250",
+            "technical_manual#c0182",
+            "technical_manual#c0376"
+          ],
+          "times_ms": 0.1471250143367797
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8772,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0012",
+            "technical_manual#c0182",
+            "technical_manual#c0179",
+            "technical_manual#c0148",
+            "technical_manual#c0098"
+          ],
+          "times_ms": 1.0469170229043812
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0148",
+            "technical_manual#c0012",
+            "technical_manual#c0070",
+            "technical_manual#c0135",
+            "technical_manual#c0180"
+          ],
+          "times_ms": 4.0571670106146485
+        }
+      }
+    },
+    {
+      "id": "q055",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0475",
+            "technical_manual#c0516",
+            "technical_manual#c0253",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.8872920006979257
+        },
+        "dense_lsa": {
+          "recall@5": 0.5,
+          "recall@10": 0.5,
+          "mrr": 1.0,
+          "ndcg@10": 0.6131,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0475",
+            "technical_manual#c0098",
+            "technical_manual#c0070",
+            "technical_manual#c0387",
+            "technical_manual#c0310"
+          ],
+          "times_ms": 0.14637500862590969
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.5,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.7904,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0475",
+            "technical_manual#c0070",
+            "technical_manual#c0253",
+            "technical_manual#c0098",
+            "technical_manual#c0310"
+          ],
+          "times_ms": 1.0336670093238354
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0475",
+            "technical_manual#c0516",
+            "technical_manual#c0253",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.043124994495884
+        }
+      }
+    },
+    {
+      "id": "q056",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.6934,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0262",
+            "technical_manual#c0446",
+            "technical_manual#c0007",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.8636669954285026
+        },
+        "dense_lsa": {
+          "recall@5": 0.5,
+          "recall@10": 1.0,
+          "mrr": 0.25,
+          "ndcg@10": 0.4825,
+          "first_gold_rank": 4,
+          "top_ids": [
+            "technical_manual#c0262",
+            "technical_manual#c0098",
+            "technical_manual#c0272",
+            "technical_manual#c0446",
+            "technical_manual#c0070"
+          ],
+          "times_ms": 0.14845799887552857
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.6934,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0262",
+            "technical_manual#c0446",
+            "technical_manual#c0007",
+            "technical_manual#c0070",
+            "technical_manual#c0098"
+          ],
+          "times_ms": 1.0121249943040311
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0007",
+            "technical_manual#c0446",
+            "technical_manual#c0262",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.011917015304789
+        }
+      }
+    },
+    {
+      "id": "q057",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0019",
+            "technical_manual#c0385",
+            "technical_manual#c0264",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.892625015694648
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0019",
+            "technical_manual#c0385",
+            "technical_manual#c0437",
+            "technical_manual#c0022",
+            "technical_manual#c0310"
+          ],
+          "times_ms": 0.14849999570287764
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0019",
+            "technical_manual#c0385",
+            "technical_manual#c0264",
+            "technical_manual#c0070",
+            "technical_manual#c0310"
+          ],
+          "times_ms": 1.0411250113975257
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0019",
+            "technical_manual#c0385",
+            "technical_manual#c0264",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.371540999272838
+        }
+      }
+    },
+    {
+      "id": "q058",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0375",
+            "technical_manual#c0374",
+            "technical_manual#c0276",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 1.0627089941408485
+        },
+        "dense_lsa": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.3333,
+          "ndcg@10": 0.5706,
+          "first_gold_rank": 3,
+          "top_ids": [
+            "technical_manual#c0310",
+            "technical_manual#c0292",
+            "technical_manual#c0375",
+            "technical_manual#c0374",
+            "technical_manual#c0276"
+          ],
+          "times_ms": 0.1782500185072422
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0375",
+            "technical_manual#c0374",
+            "technical_manual#c0276",
+            "technical_manual#c0292",
+            "technical_manual#c0310"
+          ],
+          "times_ms": 1.2409590126480907
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0374",
+            "technical_manual#c0375",
+            "technical_manual#c0276",
+            "technical_manual#c0070",
+            "technical_manual#c0316"
+          ],
+          "times_ms": 4.328500013798475
+        }
+      }
+    },
+    {
+      "id": "q059",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0205",
+            "technical_manual#c0124",
+            "technical_manual#c0280",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.8505420119035989
+        },
+        "dense_lsa": {
+          "recall@5": 0.5,
+          "recall@10": 0.5,
+          "mrr": 1.0,
+          "ndcg@10": 0.6131,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0205",
+            "technical_manual#c0182",
+            "technical_manual#c0044",
+            "technical_manual#c0292",
+            "technical_manual#c0310"
+          ],
+          "times_ms": 0.14733299030922353
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8503,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0205",
+            "technical_manual#c0280",
+            "technical_manual#c0070",
+            "technical_manual#c0182",
+            "technical_manual#c0124"
+          ],
+          "times_ms": 0.9978750022128224
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0205",
+            "technical_manual#c0124",
+            "technical_manual#c0280",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.241875023581088
+        }
+      }
+    },
+    {
+      "id": "q060",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0455",
+            "technical_manual#c0514",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 1.0311249934602529
+        },
+        "dense_lsa": {
+          "recall@5": 0.5,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.7904,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0455",
+            "technical_manual#c0022",
+            "technical_manual#c0070",
+            "technical_manual#c0292",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 0.1604169956408441
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9197,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0455",
+            "technical_manual#c0070",
+            "technical_manual#c0514",
+            "technical_manual#c0179",
+            "technical_manual#c0182"
+          ],
+          "times_ms": 1.191541989101097
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0455",
+            "technical_manual#c0514",
+            "technical_manual#c0070",
+            "technical_manual#c0135",
+            "technical_manual#c0180"
+          ],
+          "times_ms": 4.3214169854763895
+        }
+      }
+    },
+    {
+      "id": "q061",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.6934,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0290",
+            "technical_manual#c0219",
+            "technical_manual#c0020",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.8758330077398568
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.5,
+          "mrr": 0.125,
+          "ndcg@10": 0.1934,
+          "first_gold_rank": 8,
+          "top_ids": [
+            "technical_manual#c0290",
+            "technical_manual#c0292",
+            "technical_manual#c0168",
+            "technical_manual#c0387",
+            "technical_manual#c0310"
+          ],
+          "times_ms": 0.14600000577047467
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.5,
+          "recall@10": 0.5,
+          "mrr": 0.5,
+          "ndcg@10": 0.3869,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0290",
+            "technical_manual#c0219",
+            "technical_manual#c0292",
+            "technical_manual#c0179",
+            "technical_manual#c0070"
+          ],
+          "times_ms": 1.0218330135103315
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.6934,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0290",
+            "technical_manual#c0020",
+            "technical_manual#c0219",
+            "technical_manual#c0070",
+            "technical_manual#c0180"
+          ],
+          "times_ms": 4.050875024404377
+        }
+      }
+    },
+    {
+      "id": "q062",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9197,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0330",
+            "technical_manual#c0307",
+            "technical_manual#c0030",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.8778749906923622
+        },
+        "dense_lsa": {
+          "recall@5": 0.5,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8316,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0330",
+            "technical_manual#c0054",
+            "technical_manual#c0168",
+            "technical_manual#c0179",
+            "technical_manual#c0310"
+          ],
+          "times_ms": 0.22408299264498055
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0330",
+            "technical_manual#c0030",
+            "technical_manual#c0307",
+            "technical_manual#c0179",
+            "technical_manual#c0182"
+          ],
+          "times_ms": 1.1019579833373427
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0330",
+            "technical_manual#c0030",
+            "technical_manual#c0307",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.650749993743375
+        }
+      }
+    },
+    {
+      "id": "q063",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.6934,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0330",
+            "technical_manual#c0231",
+            "technical_manual#c0197",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.933834002353251
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0833,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 12,
+          "top_ids": [
+            "technical_manual#c0330",
+            "technical_manual#c0179",
+            "technical_manual#c0168",
+            "technical_manual#c0310",
+            "technical_manual#c0387"
+          ],
+          "times_ms": 0.159624993102625
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.5,
+          "recall@10": 1.0,
+          "mrr": 0.25,
+          "ndcg@10": 0.4413,
+          "first_gold_rank": 4,
+          "top_ids": [
+            "technical_manual#c0330",
+            "technical_manual#c0179",
+            "technical_manual#c0070",
+            "technical_manual#c0231",
+            "technical_manual#c0310"
+          ],
+          "times_ms": 1.093458995455876
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 0.5,
+          "ndcg@10": 0.6934,
+          "first_gold_rank": 2,
+          "top_ids": [
+            "technical_manual#c0330",
+            "technical_manual#c0197",
+            "technical_manual#c0231",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.2345419933553785
+        }
+      }
+    },
+    {
+      "id": "q064",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0281",
+            "technical_manual#c0392",
+            "technical_manual#c0070",
+            "technical_manual#c0107",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 0.8584170136600733
+        },
+        "dense_lsa": {
+          "recall@5": 0.5,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.7977,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0281",
+            "technical_manual#c0022",
+            "technical_manual#c0272",
+            "technical_manual#c0250",
+            "technical_manual#c0292"
+          ],
+          "times_ms": 0.14612500672228634
+        },
+        "hybrid_rrf": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0281",
+            "technical_manual#c0392",
+            "technical_manual#c0070",
+            "technical_manual#c0098",
+            "technical_manual#c0292"
+          ],
+          "times_ms": 1.0045420203823596
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0281",
+            "technical_manual#c0392",
+            "technical_manual#c0070",
+            "technical_manual#c0135",
+            "technical_manual#c0316"
+          ],
+          "times_ms": 4.502584022702649
+        }
+      }
+    },
+    {
+      "id": "q065",
+      "kind": "collision",
+      "n_gold": 2,
+      "configs": {
+        "bm25": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.9197,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0200",
+            "technical_manual#c0340",
+            "technical_manual#c0028",
+            "technical_manual#c0070",
+            "technical_manual#c0107"
+          ],
+          "times_ms": 0.9180409833788872
+        },
+        "dense_lsa": {
+          "recall@5": 0.5,
+          "recall@10": 0.5,
+          "mrr": 1.0,
+          "ndcg@10": 0.6131,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0200",
+            "technical_manual#c0098",
+            "technical_manual#c0022",
+            "technical_manual#c0182",
+            "technical_manual#c0298"
+          ],
+          "times_ms": 0.1562919933348894
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.5,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 0.8175,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0200",
+            "technical_manual#c0340",
+            "technical_manual#c0098",
+            "technical_manual#c0182",
+            "technical_manual#c0179"
+          ],
+          "times_ms": 1.0743329767137766
+        },
+        "hybrid_rerank": {
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr": 1.0,
+          "ndcg@10": 1.0,
+          "first_gold_rank": 1,
+          "top_ids": [
+            "technical_manual#c0200",
+            "technical_manual#c0028",
+            "technical_manual#c0340",
+            "technical_manual#c0070",
+            "technical_manual#c0135"
+          ],
+          "times_ms": 4.20662498800084
+        }
+      }
+    },
+    {
+      "id": "q066",
+      "kind": "chapter_threshold",
+      "n_gold": 3,
+      "configs": {
+        "bm25": {
+          "recall@5": 0.0,
+          "recall@10": 0.3333,
+          "mrr": 0.1667,
+          "ndcg@10": 0.1672,
+          "first_gold_rank": 6,
+          "top_ids": [
+            "technical_manual#c0170",
+            "technical_manual#c0331",
+            "technical_manual#c0193",
+            "technical_manual#c0218",
+            "technical_manual#c0244"
+          ],
+          "times_ms": 1.0055419988930225
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0213,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 47,
+          "top_ids": [
+            "technical_manual#c0040",
+            "technical_manual#c0235",
+            "technical_manual#c0430",
+            "technical_manual#c0222",
+            "technical_manual#c0417"
+          ],
+          "times_ms": 0.15287499991245568
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0769,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 13,
+          "top_ids": [
+            "technical_manual#c0170",
+            "technical_manual#c0066",
+            "technical_manual#c0261",
+            "technical_manual#c0331",
+            "technical_manual#c0365"
+          ],
+          "times_ms": 1.1584169988054782
+        },
+        "hybrid_rerank": {
+          "recall@5": 0.0,
+          "recall@10": 0.3333,
+          "mrr": 0.1429,
+          "ndcg@10": 0.1564,
+          "first_gold_rank": 7,
+          "top_ids": [
+            "technical_manual#c0170",
+            "technical_manual#c0303",
+            "technical_manual#c0184",
+            "technical_manual#c0244",
+            "technical_manual#c0218"
+          ],
+          "times_ms": 4.0608340059407055
+        }
+      }
+    },
+    {
+      "id": "q067",
+      "kind": "chapter_threshold",
+      "n_gold": 4,
+      "configs": {
+        "bm25": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0066,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 152,
+          "top_ids": [
+            "technical_manual#c0170",
+            "technical_manual#c0319",
+            "technical_manual#c0126",
+            "technical_manual#c0070",
+            "technical_manual#c0412"
+          ],
+          "times_ms": 0.905958004295826
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0104,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 96,
+          "top_ids": [
+            "technical_manual#c0040",
+            "technical_manual#c0235",
+            "technical_manual#c0430",
+            "technical_manual#c0066",
+            "technical_manual#c0222"
+          ],
+          "times_ms": 0.17625000327825546
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0051,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 196,
+          "top_ids": [
+            "technical_manual#c0170",
+            "technical_manual#c0066",
+            "technical_manual#c0319",
+            "technical_manual#c0126",
+            "technical_manual#c0070"
+          ],
+          "times_ms": 1.0822080075740814
+        },
+        "hybrid_rerank": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0051,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 196,
+          "top_ids": [
+            "technical_manual#c0170",
+            "technical_manual#c0319",
+            "technical_manual#c0070",
+            "technical_manual#c0501",
+            "technical_manual#c0251"
+          ],
+          "times_ms": 3.927333018509671
+        }
+      }
+    },
+    {
+      "id": "q068",
+      "kind": "chapter_threshold",
+      "n_gold": 3,
+      "configs": {
+        "bm25": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0058,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 171,
+          "top_ids": [
+            "technical_manual#c0274",
+            "technical_manual#c0286",
+            "technical_manual#c0344",
+            "technical_manual#c0457",
+            "technical_manual#c0387"
+          ],
+          "times_ms": 0.8886670111678541
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0075,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 133,
+          "top_ids": [
+            "technical_manual#c0430",
+            "technical_manual#c0040",
+            "technical_manual#c0235",
+            "technical_manual#c0014",
+            "technical_manual#c0209"
+          ],
+          "times_ms": 0.14866600395180285
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0063,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 160,
+          "top_ids": [
+            "technical_manual#c0274",
+            "technical_manual#c0066",
+            "technical_manual#c0170",
+            "technical_manual#c0286",
+            "technical_manual#c0014"
+          ],
+          "times_ms": 1.037333015119657
+        },
+        "hybrid_rerank": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0063,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 160,
+          "top_ids": [
+            "technical_manual#c0274",
+            "technical_manual#c0457",
+            "technical_manual#c0387",
+            "technical_manual#c0286",
+            "technical_manual#c0458"
+          ],
+          "times_ms": 3.7363330193329602
+        }
+      }
+    },
+    {
+      "id": "q069",
+      "kind": "chapter_threshold",
+      "n_gold": 5,
+      "configs": {
+        "bm25": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0149,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 67,
+          "top_ids": [
+            "technical_manual#c0209",
+            "technical_manual#c0301",
+            "technical_manual#c0464",
+            "technical_manual#c0406",
+            "technical_manual#c0322"
+          ],
+          "times_ms": 0.9038329881150275
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0042,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 239,
+          "top_ids": [
+            "technical_manual#c0027",
+            "technical_manual#c0222",
+            "technical_manual#c0417",
+            "technical_manual#c0430",
+            "technical_manual#c0040"
+          ],
+          "times_ms": 0.14770799316465855
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0118,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 85,
+          "top_ids": [
+            "technical_manual#c0209",
+            "technical_manual#c0301",
+            "technical_manual#c0464",
+            "technical_manual#c0066",
+            "technical_manual#c0406"
+          ],
+          "times_ms": 1.051540981279686
+        },
+        "hybrid_rerank": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0118,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 85,
+          "top_ids": [
+            "technical_manual#c0209",
+            "technical_manual#c0322",
+            "technical_manual#c0406",
+            "technical_manual#c0093",
+            "technical_manual#c0370"
+          ],
+          "times_ms": 4.091790993697941
+        }
+      }
+    },
+    {
+      "id": "q070",
+      "kind": "chapter_threshold",
+      "n_gold": 3,
+      "configs": {
+        "bm25": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0172,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 58,
+          "top_ids": [
+            "technical_manual#c0287",
+            "technical_manual#c0214",
+            "technical_manual#c0338",
+            "technical_manual#c0340",
+            "technical_manual#c0017"
+          ],
+          "times_ms": 0.8851669845171273
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0084,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 119,
+          "top_ids": [
+            "technical_manual#c0430",
+            "technical_manual#c0040",
+            "technical_manual#c0235",
+            "technical_manual#c0027",
+            "technical_manual#c0417"
+          ],
+          "times_ms": 0.14691700926050544
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0161,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 62,
+          "top_ids": [
+            "technical_manual#c0287",
+            "technical_manual#c0066",
+            "technical_manual#c0170",
+            "technical_manual#c0214",
+            "technical_manual#c0338"
+          ],
+          "times_ms": 1.0320839937776327
+        },
+        "hybrid_rerank": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0161,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 62,
+          "top_ids": [
+            "technical_manual#c0287",
+            "technical_manual#c0214",
+            "technical_manual#c0017",
+            "technical_manual#c0419",
+            "technical_manual#c0338"
+          ],
+          "times_ms": 3.751459007617086
+        }
+      }
+    },
+    {
+      "id": "q071",
+      "kind": "chapter_threshold",
+      "n_gold": 4,
+      "configs": {
+        "bm25": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0102,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 98,
+          "top_ids": [
+            "technical_manual#c0339",
+            "technical_manual#c0343",
+            "technical_manual#c0218",
+            "technical_manual#c0412",
+            "technical_manual#c0060"
+          ],
+          "times_ms": 0.8984589949250221
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0119,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 84,
+          "top_ids": [
+            "technical_manual#c0235",
+            "technical_manual#c0430",
+            "technical_manual#c0040",
+            "technical_manual#c0066",
+            "technical_manual#c0027"
+          ],
+          "times_ms": 0.14554100926034153
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0125,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 80,
+          "top_ids": [
+            "technical_manual#c0066",
+            "technical_manual#c0339",
+            "technical_manual#c0170",
+            "technical_manual#c0343",
+            "technical_manual#c0365"
+          ],
+          "times_ms": 1.0440000041853637
+        },
+        "hybrid_rerank": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0125,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 80,
+          "top_ids": [
+            "technical_manual#c0339",
+            "technical_manual#c0218",
+            "technical_manual#c0412",
+            "technical_manual#c0127",
+            "technical_manual#c0343"
+          ],
+          "times_ms": 3.7486249930225313
+        }
+      }
+    },
+    {
+      "id": "q072",
+      "kind": "chapter_threshold",
+      "n_gold": 5,
+      "configs": {
+        "bm25": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0909,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 11,
+          "top_ids": [
+            "technical_manual#c0075",
+            "technical_manual#c0169",
+            "technical_manual#c0077",
+            "technical_manual#c0036",
+            "technical_manual#c0066"
+          ],
+          "times_ms": 1.0344999900553375
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0213,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 47,
+          "top_ids": [
+            "technical_manual#c0066",
+            "technical_manual#c0105",
+            "technical_manual#c0235",
+            "technical_manual#c0430",
+            "technical_manual#c0040"
+          ],
+          "times_ms": 0.16370799858123064
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.05,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 20,
+          "top_ids": [
+            "technical_manual#c0066",
+            "technical_manual#c0075",
+            "technical_manual#c0169",
+            "technical_manual#c0077",
+            "technical_manual#c0036"
+          ],
+          "times_ms": 1.1982079886365682
+        },
+        "hybrid_rerank": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0833,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 12,
+          "top_ids": [
+            "technical_manual#c0077",
+            "technical_manual#c0075",
+            "technical_manual#c0169",
+            "technical_manual#c0036",
+            "technical_manual#c0066"
+          ],
+          "times_ms": 4.052375006722286
+        }
+      }
+    },
+    {
+      "id": "q073",
+      "kind": "chapter_threshold",
+      "n_gold": 6,
+      "configs": {
+        "bm25": {
+          "recall@5": 0.0,
+          "recall@10": 0.1667,
+          "mrr": 0.125,
+          "ndcg@10": 0.0955,
+          "first_gold_rank": 8,
+          "top_ids": [
+            "technical_manual#c0482",
+            "technical_manual#c0369",
+            "technical_manual#c0440",
+            "technical_manual#c0257",
+            "technical_manual#c0289"
+          ],
+          "times_ms": 0.8703329949639738
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.02,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 50,
+          "top_ids": [
+            "technical_manual#c0352",
+            "technical_manual#c0157",
+            "technical_manual#c0417",
+            "technical_manual#c0027",
+            "technical_manual#c0222"
+          ],
+          "times_ms": 0.14812499284744263
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0909,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 11,
+          "top_ids": [
+            "technical_manual#c0482",
+            "technical_manual#c0369",
+            "technical_manual#c0066",
+            "technical_manual#c0440",
+            "technical_manual#c0257"
+          ],
+          "times_ms": 1.0184579878114164
+        },
+        "hybrid_rerank": {
+          "recall@5": 0.0,
+          "recall@10": 0.1667,
+          "mrr": 0.125,
+          "ndcg@10": 0.0955,
+          "first_gold_rank": 8,
+          "top_ids": [
+            "technical_manual#c0482",
+            "technical_manual#c0369",
+            "technical_manual#c0440",
+            "technical_manual#c0067",
+            "technical_manual#c0257"
+          ],
+          "times_ms": 3.8022910011932254
+        }
+      }
+    },
+    {
+      "id": "q074",
+      "kind": "chapter_threshold",
+      "n_gold": 4,
+      "configs": {
+        "bm25": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0149,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 67,
+          "top_ids": [
+            "technical_manual#c0209",
+            "technical_manual#c0065",
+            "technical_manual#c0305",
+            "technical_manual#c0324",
+            "technical_manual#c0154"
+          ],
+          "times_ms": 0.8576250111218542
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0095,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 105,
+          "top_ids": [
+            "technical_manual#c0027",
+            "technical_manual#c0222",
+            "technical_manual#c0417",
+            "technical_manual#c0040",
+            "technical_manual#c0430"
+          ],
+          "times_ms": 0.14654197730123997
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0111,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 90,
+          "top_ids": [
+            "technical_manual#c0209",
+            "technical_manual#c0066",
+            "technical_manual#c0065",
+            "technical_manual#c0170",
+            "technical_manual#c0305"
+          ],
+          "times_ms": 1.0041669884230942
+        },
+        "hybrid_rerank": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0111,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 90,
+          "top_ids": [
+            "technical_manual#c0209",
+            "technical_manual#c0065",
+            "technical_manual#c0324",
+            "technical_manual#c0323",
+            "technical_manual#c0128"
+          ],
+          "times_ms": 4.203416989184916
+        }
+      }
+    },
+    {
+      "id": "q075",
+      "kind": "chapter_threshold",
+      "n_gold": 6,
+      "configs": {
+        "bm25": {
+          "recall@5": 0.0,
+          "recall@10": 0.1667,
+          "mrr": 0.125,
+          "ndcg@10": 0.0955,
+          "first_gold_rank": 8,
+          "top_ids": [
+            "technical_manual#c0144",
+            "technical_manual#c0125",
+            "technical_manual#c0150",
+            "technical_manual#c0124",
+            "technical_manual#c0177"
+          ],
+          "times_ms": 0.9277089848183095
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0213,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 47,
+          "top_ids": [
+            "technical_manual#c0352",
+            "technical_manual#c0157",
+            "technical_manual#c0222",
+            "technical_manual#c0417",
+            "technical_manual#c0027"
+          ],
+          "times_ms": 0.15675000031478703
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0556,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 18,
+          "top_ids": [
+            "technical_manual#c0144",
+            "technical_manual#c0066",
+            "technical_manual#c0125",
+            "technical_manual#c0170",
+            "technical_manual#c0124"
+          ],
+          "times_ms": 1.0844589851330966
+        },
+        "hybrid_rerank": {
+          "recall@5": 0.1667,
+          "recall@10": 0.1667,
+          "mrr": 0.2,
+          "ndcg@10": 0.1171,
+          "first_gold_rank": 5,
+          "top_ids": [
+            "technical_manual#c0144",
+            "technical_manual#c0150",
+            "technical_manual#c0124",
+            "technical_manual#c0177",
+            "technical_manual#c0149"
+          ],
+          "times_ms": 3.8248340133577585
+        }
+      }
+    },
+    {
+      "id": "q076",
+      "kind": "chapter_threshold",
+      "n_gold": 5,
+      "configs": {
+        "bm25": {
+          "recall@5": 0.2,
+          "recall@10": 0.2,
+          "mrr": 0.25,
+          "ndcg@10": 0.1461,
+          "first_gold_rank": 4,
+          "top_ids": [
+            "technical_manual#c0404",
+            "technical_manual#c0343",
+            "technical_manual#c0218",
+            "technical_manual#c0412",
+            "technical_manual#c0060"
+          ],
+          "times_ms": 0.8530830091331154
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0233,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 43,
+          "top_ids": [
+            "technical_manual#c0235",
+            "technical_manual#c0430",
+            "technical_manual#c0040",
+            "technical_manual#c0066",
+            "technical_manual#c0027"
+          ],
+          "times_ms": 0.15066700871102512
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.0,
+          "recall@10": 0.2,
+          "mrr": 0.1429,
+          "ndcg@10": 0.1131,
+          "first_gold_rank": 7,
+          "top_ids": [
+            "technical_manual#c0404",
+            "technical_manual#c0066",
+            "technical_manual#c0170",
+            "technical_manual#c0343",
+            "technical_manual#c0261"
+          ],
+          "times_ms": 1.0037500178441405
+        },
+        "hybrid_rerank": {
+          "recall@5": 0.2,
+          "recall@10": 0.2,
+          "mrr": 0.3333,
+          "ndcg@10": 0.1696,
+          "first_gold_rank": 3,
+          "top_ids": [
+            "technical_manual#c0404",
+            "technical_manual#c0218",
+            "technical_manual#c0412",
+            "technical_manual#c0127",
+            "technical_manual#c0343"
+          ],
+          "times_ms": 3.7122500070836395
+        }
+      }
+    },
+    {
+      "id": "q077",
+      "kind": "chapter_threshold",
+      "n_gold": 4,
+      "configs": {
+        "bm25": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0063,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 158,
+          "top_ids": [
+            "technical_manual#c0443",
+            "technical_manual#c0369",
+            "technical_manual#c0440",
+            "technical_manual#c0257",
+            "technical_manual#c0289"
+          ],
+          "times_ms": 0.9099579765461385
+        },
+        "dense_lsa": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0159,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 63,
+          "top_ids": [
+            "technical_manual#c0157",
+            "technical_manual#c0352",
+            "technical_manual#c0027",
+            "technical_manual#c0222",
+            "technical_manual#c0417"
+          ],
+          "times_ms": 0.22366701159626245
+        },
+        "hybrid_rrf": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0073,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 137,
+          "top_ids": [
+            "technical_manual#c0443",
+            "technical_manual#c0369",
+            "technical_manual#c0066",
+            "technical_manual#c0440",
+            "technical_manual#c0257"
+          ],
+          "times_ms": 1.133624988142401
+        },
+        "hybrid_rerank": {
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "mrr": 0.0073,
+          "ndcg@10": 0.0,
+          "first_gold_rank": 137,
+          "top_ids": [
+            "technical_manual#c0443",
+            "technical_manual#c0369",
+            "technical_manual#c0440",
+            "technical_manual#c0067",
+            "technical_manual#c0257"
+          ],
+          "times_ms": 4.550332989310846
+        }
+      }
+    }
+  ]
+}

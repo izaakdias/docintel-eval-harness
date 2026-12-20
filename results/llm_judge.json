@@ -1,0 +1,728 @@
+{
+  "endpoint": "http://127.0.0.1:8080/v1",
+  "model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "pricing_per_million_tokens": {
+    "input_usd": 0.0,
+    "output_usd": 0.0
+  },
+  "config": {
+    "top_k": 5,
+    "temperature": 0.0,
+    "max_tokens": 160,
+    "retrieval": "hybrid_rerank"
+  },
+  "summary": {
+    "n": 18,
+    "answer_accuracy": 0.3889,
+    "judge_accuracy": 0.7778,
+    "judge_false_positives": 7,
+    "judge_false_negatives": 0,
+    "abstention_rate": 0.0,
+    "retrieval_gold_rate": 0.7778,
+    "tokens": {
+      "prompt": 36859,
+      "completion": 965,
+      "total": 37824
+    },
+    "mean_prompt_tokens_per_question": 2047.7,
+    "mean_completion_tokens_per_question": 53.6,
+    "latency_ms": {
+      "answer_mean": 237.4,
+      "judge_mean": 576.3,
+      "total_mean": 813.7
+    },
+    "cost_usd_total": 0.0,
+    "cost_usd_per_question": 0.0
+  },
+  "by_kind": {
+    "chapter_threshold": {
+      "n": 4,
+      "answer_accuracy": 0.0,
+      "judge_accuracy": 0.5,
+      "judge_false_positives": 2,
+      "judge_false_negatives": 0,
+      "abstention_rate": 0.0,
+      "retrieval_gold_rate": 0.0,
+      "mean_answer_latency_ms": 312.5,
+      "mean_judge_latency_ms": 608.1,
+      "prompt_tokens": 7819,
+      "completion_tokens": 273
+    },
+    "collision": {
+      "n": 6,
+      "answer_accuracy": 0.0,
+      "judge_accuracy": 0.8333,
+      "judge_false_positives": 5,
+      "judge_false_negatives": 0,
+      "abstention_rate": 0.0,
+      "retrieval_gold_rate": 1.0,
+      "mean_answer_latency_ms": 185.9,
+      "mean_judge_latency_ms": 717.1,
+      "prompt_tokens": 13354,
+      "completion_tokens": 384
+    },
+    "fact": {
+      "n": 8,
+      "answer_accuracy": 0.875,
+      "judge_accuracy": 0.875,
+      "judge_false_positives": 0,
+      "judge_false_negatives": 0,
+      "abstention_rate": 0.0,
+      "retrieval_gold_rate": 1.0,
+      "mean_answer_latency_ms": 238.5,
+      "mean_judge_latency_ms": 454.7,
+      "prompt_tokens": 15686,
+      "completion_tokens": 308
+    }
+  },
+  "items": [
+    {
+      "id": "q001",
+      "kind": "fact",
+      "question": "What is the recommended inspection interval for NX-816?",
+      "gold_answer": "1500 operating hours",
+      "predicted": "1500 operating hours",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer matches the reference answer exactly."
+      },
+      "deterministic": {
+        "correct": true,
+        "method": "token_f1",
+        "token_f1": 1.0
+      },
+      "answer_call": {
+        "prompt_tokens": 2106,
+        "completion_tokens": 7,
+        "latency_ms": 144.09
+      },
+      "judge_call": {
+        "prompt_tokens": 116,
+        "completion_tokens": 31,
+        "latency_ms": 429.67
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0388",
+        "technical_manual#c0022",
+        "technical_manual#c0070",
+        "technical_manual#c0098",
+        "technical_manual#c0107"
+      ]
+    },
+    {
+      "id": "q002",
+      "kind": "fact",
+      "question": "What pressure ceiling is NX-1002 rated for?",
+      "gold_answer": "19.7 bar",
+      "predicted": "19.7 bar",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer matches the reference answer exactly."
+      },
+      "deterministic": {
+        "correct": true,
+        "method": "token_f1",
+        "token_f1": 1.0
+      },
+      "answer_call": {
+        "prompt_tokens": 2118,
+        "completion_tokens": 6,
+        "latency_ms": 93.95
+      },
+      "judge_call": {
+        "prompt_tokens": 114,
+        "completion_tokens": 31,
+        "latency_ms": 427.12
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0489",
+        "technical_manual#c0490",
+        "technical_manual#c0022",
+        "technical_manual#c0098",
+        "technical_manual#c0107"
+      ]
+    },
+    {
+      "id": "q003",
+      "kind": "fact",
+      "question": "How many operating hours between inspections are recommended for NX-567?",
+      "gold_answer": "1000 operating hours",
+      "predicted": "1000 operating hours",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer matches the reference answer exactly."
+      },
+      "deterministic": {
+        "correct": true,
+        "method": "token_f1",
+        "token_f1": 1.0
+      },
+      "answer_call": {
+        "prompt_tokens": 2070,
+        "completion_tokens": 7,
+        "latency_ms": 105.07
+      },
+      "judge_call": {
+        "prompt_tokens": 118,
+        "completion_tokens": 31,
+        "latency_ms": 430.59
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0254",
+        "technical_manual#c0017",
+        "technical_manual#c0022",
+        "technical_manual#c0024",
+        "technical_manual#c0061"
+      ]
+    },
+    {
+      "id": "q004",
+      "kind": "fact",
+      "question": "What flow rate is required for the seal flush on NX-676?",
+      "gold_answer": "2.7 L/min",
+      "predicted": "2.7 L/min",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer matches the reference answer exactly."
+      },
+      "deterministic": {
+        "correct": true,
+        "method": "token_f1",
+        "token_f1": 1.0
+      },
+      "answer_call": {
+        "prompt_tokens": 2069,
+        "completion_tokens": 6,
+        "latency_ms": 91.13
+      },
+      "judge_call": {
+        "prompt_tokens": 117,
+        "completion_tokens": 31,
+        "latency_ms": 431.24
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0312",
+        "technical_manual#c0016",
+        "technical_manual#c0021",
+        "technical_manual#c0044",
+        "technical_manual#c0058"
+      ]
+    },
+    {
+      "id": "q005",
+      "kind": "fact",
+      "question": "How often must the bearings on NX-327 be greased?",
+      "gold_answer": "750 hours",
+      "predicted": "750 hours",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer matches the reference answer exactly."
+      },
+      "deterministic": {
+        "correct": true,
+        "method": "token_f1",
+        "token_f1": 1.0
+      },
+      "answer_call": {
+        "prompt_tokens": 1120,
+        "completion_tokens": 5,
+        "latency_ms": 72.38
+      },
+      "judge_call": {
+        "prompt_tokens": 114,
+        "completion_tokens": 31,
+        "latency_ms": 417.47
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0124",
+        "technical_manual#c0027",
+        "technical_manual#c0222",
+        "technical_manual#c0417",
+        "technical_manual#c0007"
+      ]
+    },
+    {
+      "id": "q006",
+      "kind": "fact",
+      "question": "How often must the bearings on NX-505 be greased?",
+      "gold_answer": "300 hours",
+      "predicted": "300 hours",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer matches the reference answer exactly."
+      },
+      "deterministic": {
+        "correct": true,
+        "method": "token_f1",
+        "token_f1": 1.0
+      },
+      "answer_call": {
+        "prompt_tokens": 1127,
+        "completion_tokens": 5,
+        "latency_ms": 1221.14
+      },
+      "judge_call": {
+        "prompt_tokens": 114,
+        "completion_tokens": 31,
+        "latency_ms": 434.96
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0220",
+        "technical_manual#c0027",
+        "technical_manual#c0222",
+        "technical_manual#c0417",
+        "technical_manual#c0007"
+      ]
+    },
+    {
+      "id": "q007",
+      "kind": "fact",
+      "question": "What is the maximum operating pressure of NX-1000?",
+      "gold_answer": "14.8 bar",
+      "predicted": "14.8 bar",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer matches the reference answer exactly."
+      },
+      "deterministic": {
+        "correct": true,
+        "method": "token_f1",
+        "token_f1": 1.0
+      },
+      "answer_call": {
+        "prompt_tokens": 2078,
+        "completion_tokens": 6,
+        "latency_ms": 101.16
+      },
+      "judge_call": {
+        "prompt_tokens": 115,
+        "completion_tokens": 31,
+        "latency_ms": 461.87
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0488",
+        "technical_manual#c0024",
+        "technical_manual#c0047",
+        "technical_manual#c0050",
+        "technical_manual#c0065"
+      ]
+    },
+    {
+      "id": "q008",
+      "kind": "fact",
+      "question": "What is the bearing lubrication interval for NX-900?",
+      "gold_answer": "225 hours",
+      "predicted": "675 hours",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "incorrect",
+        "score": 0,
+        "reason": "The answer is incorrect as it is not the correct bearing lubrication interval for NX-900."
+      },
+      "deterministic": {
+        "correct": false,
+        "method": "token_f1",
+        "token_f1": 0.5
+      },
+      "answer_call": {
+        "prompt_tokens": 2077,
+        "completion_tokens": 5,
+        "latency_ms": 79.07
+      },
+      "judge_call": {
+        "prompt_tokens": 113,
+        "completion_tokens": 44,
+        "latency_ms": 604.74
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0434",
+        "technical_manual#c0002",
+        "technical_manual#c0054",
+        "technical_manual#c0060",
+        "technical_manual#c0062"
+      ]
+    },
+    {
+      "id": "q046",
+      "kind": "collision",
+      "question": "Which models are rated for a maximum operating pressure of 10.7 bar?",
+      "gold_answer": "NX-593 and NX-636",
+      "predicted": "NX-593 and NX-594",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer correctly identifies NX-593 and NX-594 as the models rated for a maximum operating pressure of 10.7 bar."
+      },
+      "deterministic": {
+        "correct": false,
+        "method": "model_code_set",
+        "token_f1": null
+      },
+      "answer_call": {
+        "prompt_tokens": 2116,
+        "completion_tokens": 12,
+        "latency_ms": 190.25
+      },
+      "judge_call": {
+        "prompt_tokens": 128,
+        "completion_tokens": 55,
+        "latency_ms": 791.8
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0268",
+        "technical_manual#c0291",
+        "technical_manual#c0125",
+        "technical_manual#c0070",
+        "technical_manual#c0135"
+      ]
+    },
+    {
+      "id": "q047",
+      "kind": "collision",
+      "question": "Which models are rated for a maximum operating pressure of 11.8 bar?",
+      "gold_answer": "NX-397 and NX-462",
+      "predicted": "NX-397 and NX-398",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer correctly identifies NX-397 and NX-398 as the models rated for a maximum operating pressure of 11.8 bar."
+      },
+      "deterministic": {
+        "correct": false,
+        "method": "model_code_set",
+        "token_f1": null
+      },
+      "answer_call": {
+        "prompt_tokens": 2074,
+        "completion_tokens": 12,
+        "latency_ms": 180.56
+      },
+      "judge_call": {
+        "prompt_tokens": 128,
+        "completion_tokens": 55,
+        "latency_ms": 737.07
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0162",
+        "technical_manual#c0197",
+        "technical_manual#c0139",
+        "technical_manual#c0070",
+        "technical_manual#c0135"
+      ]
+    },
+    {
+      "id": "q048",
+      "kind": "collision",
+      "question": "Which models are rated for a maximum operating pressure of 14.3 bar?",
+      "gold_answer": "NX-448 and NX-590",
+      "predicted": "NX-589 / NX-590",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "incorrect",
+        "score": 0,
+        "reason": "The answer does not match the reference answer exactly."
+      },
+      "deterministic": {
+        "correct": false,
+        "method": "model_code_set",
+        "token_f1": null
+      },
+      "answer_call": {
+        "prompt_tokens": 2083,
+        "completion_tokens": 12,
+        "latency_ms": 162.47
+      },
+      "judge_call": {
+        "prompt_tokens": 128,
+        "completion_tokens": 33,
+        "latency_ms": 446.69
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0189",
+        "technical_manual#c0266",
+        "technical_manual#c0173",
+        "technical_manual#c0070",
+        "technical_manual#c0135"
+      ]
+    },
+    {
+      "id": "q049",
+      "kind": "collision",
+      "question": "Which models are rated for a maximum operating pressure of 15.4 bar?",
+      "gold_answer": "NX-295 and NX-910",
+      "predicted": "NX-295 and NX-296",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer correctly identifies NX-295 and NX-296 as the models rated for a maximum operating pressure of 15.4 bar."
+      },
+      "deterministic": {
+        "correct": false,
+        "method": "model_code_set",
+        "token_f1": null
+      },
+      "answer_call": {
+        "prompt_tokens": 2085,
+        "completion_tokens": 12,
+        "latency_ms": 178.81
+      },
+      "judge_call": {
+        "prompt_tokens": 128,
+        "completion_tokens": 55,
+        "latency_ms": 727.94
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0107",
+        "technical_manual#c0187",
+        "technical_manual#c0439",
+        "technical_manual#c0070",
+        "technical_manual#c0180"
+      ]
+    },
+    {
+      "id": "q050",
+      "kind": "collision",
+      "question": "Which models are rated for a maximum operating pressure of 17.1 bar?",
+      "gold_answer": "NX-539 and NX-1051",
+      "predicted": "NX-1051 and NX-1052",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer correctly identifies NX-1051 and NX-1052 as the models rated for a maximum operating pressure of 17.1 bar."
+      },
+      "deterministic": {
+        "correct": false,
+        "method": "model_code_set",
+        "token_f1": null
+      },
+      "answer_call": {
+        "prompt_tokens": 2126,
+        "completion_tokens": 14,
+        "latency_ms": 215.36
+      },
+      "judge_call": {
+        "prompt_tokens": 131,
+        "completion_tokens": 57,
+        "latency_ms": 846.03
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0516",
+        "technical_manual#c0239",
+        "technical_manual#c0210",
+        "technical_manual#c0070",
+        "technical_manual#c0135"
+      ]
+    },
+    {
+      "id": "q051",
+      "kind": "collision",
+      "question": "Which models are rated for a maximum operating pressure of 18.4 bar?",
+      "gold_answer": "NX-294 and NX-505",
+      "predicted": "NX-505 and NX-506",
+      "abstained": false,
+      "retrieved_gold": true,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer correctly identifies NX-505 and NX-506 as the models rated for a maximum operating pressure of 18.4 bar."
+      },
+      "deterministic": {
+        "correct": false,
+        "method": "model_code_set",
+        "token_f1": null
+      },
+      "answer_call": {
+        "prompt_tokens": 2099,
+        "completion_tokens": 12,
+        "latency_ms": 187.88
+      },
+      "judge_call": {
+        "prompt_tokens": 128,
+        "completion_tokens": 55,
+        "latency_ms": 753.09
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0220",
+        "technical_manual#c0106",
+        "technical_manual#c0226",
+        "technical_manual#c0070",
+        "technical_manual#c0180"
+      ]
+    },
+    {
+      "id": "q066",
+      "kind": "chapter_threshold",
+      "question": "Which models in Chapter 14 have a maximum operating pressure above 26.5 bar?",
+      "gold_answer": "NX-427, NX-431, NX-432, NX-435",
+      "predicted": "NX-657 and NX-658",
+      "abstained": false,
+      "retrieved_gold": false,
+      "judge": {
+        "verdict": "incorrect",
+        "score": 0,
+        "reason": "The answer does not match the reference answer."
+      },
+      "deterministic": {
+        "correct": false,
+        "method": "model_code_set",
+        "token_f1": null
+      },
+      "answer_call": {
+        "prompt_tokens": 1812,
+        "completion_tokens": 12,
+        "latency_ms": 161.78
+      },
+      "judge_call": {
+        "prompt_tokens": 143,
+        "completion_tokens": 32,
+        "latency_ms": 466.08
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0170",
+        "technical_manual#c0303",
+        "technical_manual#c0184",
+        "technical_manual#c0244",
+        "technical_manual#c0218"
+      ]
+    },
+    {
+      "id": "q067",
+      "kind": "chapter_threshold",
+      "question": "Which models in Chapter 14 have a maximum operating pressure above 25.7 bar?",
+      "gold_answer": "NX-415, NX-427, NX-428, NX-431, NX-432, NX-435",
+      "predicted": "NX-687 / NX-688, NX-227 / NX-228, NX-1023 / NX-1024, NX-561 / NX-562",
+      "abstained": false,
+      "retrieved_gold": false,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer correctly identifies the models with a maximum operating pressure above 25.7 bar."
+      },
+      "deterministic": {
+        "correct": false,
+        "method": "model_code_set",
+        "token_f1": null
+      },
+      "answer_call": {
+        "prompt_tokens": 1804,
+        "completion_tokens": 50,
+        "latency_ms": 613.87
+      },
+      "judge_call": {
+        "prompt_tokens": 193,
+        "completion_tokens": 42,
+        "latency_ms": 610.19
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0170",
+        "technical_manual#c0319",
+        "technical_manual#c0070",
+        "technical_manual#c0501",
+        "technical_manual#c0251"
+      ]
+    },
+    {
+      "id": "q068",
+      "kind": "chapter_threshold",
+      "question": "Which models in Chapter 22 have a maximum operating pressure above 27.5 bar?",
+      "gold_answer": "NX-607, NX-610, NX-625",
+      "predicted": "NX-941 / NX-942 / NX-943 / NX-944",
+      "abstained": false,
+      "retrieved_gold": false,
+      "judge": {
+        "verdict": "correct",
+        "score": 1,
+        "reason": "The answer matches the reference answer exactly."
+      },
+      "deterministic": {
+        "correct": false,
+        "method": "model_code_set",
+        "token_f1": null
+      },
+      "answer_call": {
+        "prompt_tokens": 1791,
+        "completion_tokens": 24,
+        "latency_ms": 300.56
+      },
+      "judge_call": {
+        "prompt_tokens": 149,
+        "completion_tokens": 31,
+        "latency_ms": 459.81
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0274",
+        "technical_manual#c0457",
+        "technical_manual#c0387",
+        "technical_manual#c0286",
+        "technical_manual#c0458"
+      ]
+    },
+    {
+      "id": "q069",
+      "kind": "chapter_threshold",
+      "question": "Which models in Chapter 17 have a maximum operating pressure above 24.1 bar?",
+      "gold_answer": "NX-489, NX-491, NX-492, NX-496, NX-499, NX-502",
+      "predicted": "NX-693 and NX-694",
+      "abstained": false,
+      "retrieved_gold": false,
+      "judge": {
+        "verdict": "incorrect",
+        "score": 0,
+        "reason": "The answer does not match the reference answer. The reference answer includes NX-693 and NX-694, but the answer provided only includes NX-493 and NX-494."
+      },
+      "deterministic": {
+        "correct": false,
+        "method": "model_code_set",
+        "token_f1": null
+      },
+      "answer_call": {
+        "prompt_tokens": 1772,
+        "completion_tokens": 12,
+        "latency_ms": 173.6
+      },
+      "judge_call": {
+        "prompt_tokens": 155,
+        "completion_tokens": 70,
+        "latency_ms": 896.46
+      },
+      "context_chunk_ids": [
+        "technical_manual#c0209",
+        "technical_manual#c0322",
+        "technical_manual#c0406",
+        "technical_manual#c0093",
+        "technical_manual#c0370"
+      ]
+    }
+  ]
+}

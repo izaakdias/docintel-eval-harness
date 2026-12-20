@@ -1,0 +1,132 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>docintel-eval-harness — evaluation report</title>
+<style>
+    :root { --ink:#14181f; --muted:#5b6675; --line:#dfe4ea; --bg:#f5f6f8; --card:#ffffff; --accent:#1f4fd8; --good:#0f7b52; --bad:#b3261e; --warn:#9a6200; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.45; }
+    header { background:#101827; color:#fff; padding:36px 40px 28px; }
+    header h1 { margin:0 0 6px; font-size:26px; letter-spacing:-0.02em; }
+    header p { margin:0; color:#b8c2d6; font-size:14px; max-width:900px; }
+    main { max-width:1180px; margin:0 auto; padding:26px 22px 60px; }
+    section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:22px 24px; margin:0 0 20px; }
+    h2 { margin:0 0 4px; font-size:17px; letter-spacing:-0.01em; }
+    h2 + .sub { color:var(--muted); font-size:13px; margin:0 0 16px; }
+    .cards { display:grid; grid-template-columns:repeat(4, 1fr); gap:14px; }
+    .card { border:1px solid var(--line); border-radius:10px; padding:14px 16px; background:#fbfcfe; }
+    .card .big { font-size:26px; font-weight:650; letter-spacing:-0.02em; }
+    .card .lbl { font-size:12px; color:var(--muted); margin-top:2px; }
+    .card .note { font-size:12px; color:var(--good); margin-top:6px; }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th { text-align:left; color:var(--muted); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:0.03em; border-bottom:1px solid var(--line); padding:8px 8px; }
+    td { border-bottom:1px solid #eef1f4; padding:8px 8px; vertical-align:top; }
+    tr:last-child td { border-bottom:0; }
+    td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; background:#eef1f5; border-radius:4px; padding:1px 5px; }
+    .delta-pos { color:var(--good); font-weight:600; } .delta-neg { color:var(--bad); font-weight:600; } .delta-zero { color:var(--muted); }
+    .pill { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:99px; }
+    .pill.resolved { background:#e3f4ec; color:var(--good); } .pill.reduced { background:#eaf1ff; color:var(--accent); }
+    .pill.remaining, .pill.unchanged { background:#fff2d9; color:var(--warn); } .pill.new, .pill.worsened { background:#fde8e6; color:var(--bad); }
+    .pass { background:#e3f4ec; color:var(--good); border-color:#b9e2cf; } .fail { background:#fde8e6; color:var(--bad); border-color:#f3c1bc; }
+    .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .bar-row { display:grid; grid-template-columns:190px 1fr 130px; gap:10px; align-items:center; margin:7px 0; font-size:13px; }
+    .bar { height:12px; background:#eef1f5; border-radius:6px; overflow:hidden; }
+    .bar > span { display:block; height:100%; background:var(--accent); border-radius:6px; }
+    .bar.v0 > span { background:#9aa6b8; }
+    .ev td { font-size:12.5px; }
+    .ok { color:var(--good); font-weight:700; }
+    footer { color:var(--muted); font-size:12px; text-align:center; margin-top:24px; }
+    @media (max-width: 820px) { .cards { grid-template-columns:repeat(2, 1fr); } .grid2 { grid-template-columns:1fr; } }
+    </style></head><body>
+<header><h1>docintel-eval-harness — evaluation report</h1>
+<p>Offline, deterministic evaluation of evidence-grounded document extraction and hybrid retrieval on synthetic messy PDFs. Every number below is measured by running the code in this repository; no manual edits.</p></header><main>
+<section><h2>Extraction scorecard</h2><p class='sub'>15 synthetic documents · 115 gold fields · 80 gold table rows · OCR backend: apple_vision, none</p>
+<div class='cards'>
+<div class='card'><div class='big'>100.0%</div><div class='lbl'>Field value accuracy · v1_grounded</div><div class='note'>v0_naive: 60.0%</div></div>
+<div class='card'><div class='big'>100.0%</div><div class='lbl'>Grounded accuracy · value + verified evidence + right page/section</div><div class='note'>v0_naive: 0.0%</div></div>
+<div class='card'><div class='big'>94.7%</div><div class='lbl'>Table row F1 (exact rows)</div><div class='note'>v0_naive: 66.7%</div></div>
+<div class='card'><div class='big'>93.6%</div><div class='lbl'>Table cell accuracy</div><div class='note'>v0_naive: 53.2%</div></div>
+</div></section>
+<section><h2>Naive baseline vs grounded pipeline</h2><p class='sub'>v0_naive: flat regex, first match wins, no amendments, no OCR, per-page table heuristic. v1_grounded: layout, table stitching, amendment resolution, OCR, evidence gate.</p><table><thead><tr><th>Metric</th><th class='num'>v0_naive</th><th class='num'>v1_grounded</th><th class='num'>Delta</th></tr></thead><tbody>
+<tr><td>Field value accuracy</td><td class='num'>60.0%</td><td class='num'>100.0%</td><td class='num delta-pos'>+40.0 pp</td></tr>
+<tr><td>Field grounded accuracy (value + verified evidence + right page/section)</td><td class='num'>0.0%</td><td class='num'>100.0%</td><td class='num delta-pos'>+100.0 pp</td></tr>
+<tr><td>Table row F1 (exact rows)</td><td class='num'>66.7%</td><td class='num'>94.7%</td><td class='num delta-pos'>+28.1 pp</td></tr>
+<tr><td>Table row precision</td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num delta-zero'>+0.0 pp</td></tr>
+<tr><td>Table row recall</td><td class='num'>50.0%</td><td class='num'>90.0%</td><td class='num delta-pos'>+40.0 pp</td></tr>
+<tr><td>Table cell accuracy</td><td class='num'>53.2%</td><td class='num'>93.6%</td><td class='num delta-pos'>+40.4 pp</td></tr>
+<tr><td>Table grounded row accuracy</td><td class='num'>0.0%</td><td class='num'>90.0%</td><td class='num delta-pos'>+90.0 pp</td></tr>
+</tbody></table></section>
+<section><h2>Metric comparison at a glance</h2><p class='sub'>Grey = v0_naive, blue = v1_grounded.</p>
+<div class='bar-row'><div>Field value accuracy</div><div><div class='bar v0'><span style='width:60.0%'></span></div><div class='bar' style='margin-top:4px'><span style='width:100.0%'></span></div></div><div style='text-align:right'>60.0% → <b>100.0%</b></div></div>
+<div class='bar-row'><div>Field grounded accuracy</div><div><div class='bar v0'><span style='width:0.0%'></span></div><div class='bar' style='margin-top:4px'><span style='width:100.0%'></span></div></div><div style='text-align:right'>0.0% → <b>100.0%</b></div></div>
+<div class='bar-row'><div>Table row F1</div><div><div class='bar v0'><span style='width:66.7%'></span></div><div class='bar' style='margin-top:4px'><span style='width:94.7%'></span></div></div><div style='text-align:right'>66.7% → <b>94.7%</b></div></div>
+<div class='bar-row'><div>Table cell accuracy</div><div><div class='bar v0'><span style='width:53.2%'></span></div><div class='bar' style='margin-top:4px'><span style='width:93.6%'></span></div></div><div style='text-align:right'>53.2% → <b>93.6%</b></div></div>
+</section>
+<section><h2>v1_grounded by document type</h2><p class='sub'>Latency is end-to-end per document (PDF load + OCR when needed + extraction), excluding one-off OCR engine warm-up.</p><table><thead><tr><th>Doc type</th><th class='num'>Docs</th><th class='num'>Field acc.</th><th class='num'>Grounded acc.</th><th class='num'>Table row F1</th><th class='num'>Table cell acc.</th><th class='num'>ms/doc</th></tr></thead><tbody>
+<tr><td><code>contract</code></td><td class='num'>5</td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num'>83</td></tr>
+<tr><td><code>inspection_report</code></td><td class='num'>5</td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num'>73</td></tr>
+<tr><td><code>scanned_form</code></td><td class='num'>5</td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num'>75.0%</td><td class='num'>60.0%</td><td class='num'>389</td></tr>
+</tbody></table></section>
+<section><h2>Failure taxonomy</h2><p class='sub'>Every wrong or ungrounded event is classified automatically against the golden labels.</p><table><thead><tr><th>Failure label</th><th>What it means</th><th class='num'>v0_naive</th><th class='num'>v1_grounded</th><th>Status</th></tr></thead><tbody>
+<tr><td><code>citation_not_in_source</code></td><td>cited snippet could not be verified on the cited page</td><td class='num'>69</td><td class='num'>0</td><td><span class='pill resolved'>resolved</span></td></tr>
+<tr><td><code>missed_field</code></td><td>field absent from the extraction</td><td class='num'>40</td><td class='num'>0</td><td><span class='pill resolved'>resolved</span></td></tr>
+<tr><td><code>missed_row</code></td><td>gold table row missing (e.g. continuation page lost)</td><td class='num'>40</td><td class='num'>8</td><td><span class='pill reduced'>reduced</span></td></tr>
+<tr><td><code>missed_table</code></td><td>table not found</td><td class='num'>5</td><td class='num'>2</td><td><span class='pill reduced'>reduced</span></td></tr>
+<tr><td><code>table_row_unverified</code></td><td>row cells could not be verified on the cited page</td><td class='num'>40</td><td class='num'>0</td><td><span class='pill resolved'>resolved</span></td></tr>
+<tr><td><code>table_row_wrong_locator</code></td><td>row cited on wrong page/section</td><td class='num'>40</td><td class='num'>0</td><td><span class='pill resolved'>resolved</span></td></tr>
+<tr><td><code>wrong_locator</code></td><td>valid snippet but wrong page and/or section</td><td class='num'>69</td><td class='num'>0</td><td><span class='pill resolved'>resolved</span></td></tr>
+<tr><td><code>wrong_value_stale</code></td><td>picked a superseded value (e.g. pre-amendment term)</td><td class='num'>6</td><td class='num'>0</td><td><span class='pill resolved'>resolved</span></td></tr>
+</tbody></table></section>
+<section><h2>Evidence mapping example — <code>contract_01</code></h2><p class='sub'>Each field carries the page, section and verification of its supporting snippet. Rows with <code>amendment</code> are terms overridden later in the contract.</p><table class='ev'><thead><tr><th>Field</th><th>Value</th><th>Source</th><th class='num'>Page</th><th>Section</th><th>Gate</th></tr></thead><tbody>
+<tr><td><code>contract_id</code></td><td>MSA-2026-1064</td><td>kv</td><td class='num'>1</td><td>1. Key Terms</td><td><span class='ok'>✓ verified</span></td></tr>
+<tr><td><code>vendor_name</code></td><td>Northwind Systems Ltd</td><td>kv</td><td class='num'>1</td><td>1. Key Terms</td><td><span class='ok'>✓ verified</span></td></tr>
+<tr><td><code>customer_name</code></td><td>Cascade Ports Corporation</td><td>kv</td><td class='num'>1</td><td>1. Key Terms</td><td><span class='ok'>✓ verified</span></td></tr>
+<tr><td><code>effective_date</code></td><td>2026-01-05</td><td>kv</td><td class='num'>1</td><td>1. Key Terms</td><td><span class='ok'>✓ verified</span></td></tr>
+<tr><td><code>governing_law</code></td><td>England and Wales</td><td>kv</td><td class='num'>1</td><td>1. Key Terms</td><td><span class='ok'>✓ verified</span></td></tr>
+<tr><td><code>termination_notice_days</code></td><td>45</td><td>amendment (amendment)</td><td class='num'>3</td><td>7. Amendments</td><td><span class='ok'>✓ verified</span></td></tr>
+<tr><td><code>contract_value</code></td><td>136446.36</td><td>amendment (amendment)</td><td class='num'>3</td><td>7. Amendments</td><td><span class='ok'>✓ verified</span></td></tr>
+<tr><td><code>currency</code></td><td>USD</td><td>kv</td><td class='num'>1</td><td>1. Key Terms</td><td><span class='ok'>✓ verified</span></td></tr>
+</tbody></table></section>
+<section><h2>Regression gate</h2>
+<p><span class='pill pass' style='font-size:13px;padding:6px 12px'>PASS</span> &nbsp; all floors and no-regression checks satisfied</p>
+<p class='sub'>Floors: field_value_accuracy ≥ 0.95, table_row_f1 ≥ 0.9, max_drop_vs_baseline ≥ 0.02</p></section>
+<section><h2>Hybrid retrieval benchmark</h2><p class='sub'>521 section chunks · 401 pages · 77 questions · LSA dim 64 · dense weight in RRF 0.5 · chunking 189.6 ms · index build 141.5 ms</p>
+<table><thead><tr><th>Retriever</th><th class='num'>Recall@5</th><th class='num'>Recall@10</th><th class='num'>MRR</th><th class='num'>nDCG@10</th><th class='num'>ms/query</th></tr></thead><tbody>
+<tr><td><code>bm25</code></td><td class='num'>84.7%</td><td class='num'>85.5%</td><td class='num'>0.829</td><td class='num'>0.830</td><td class='num'>0.76</td></tr>
+<tr><td><code>dense_lsa</code></td><td class='num'>71.4%</td><td class='num'>77.9%</td><td class='num'>0.736</td><td class='num'>0.716</td><td class='num'>0.16</td></tr>
+<tr><td><code>hybrid_rrf</code></td><td class='num'>81.8%</td><td class='num'>84.0%</td><td class='num'>0.808</td><td class='num'>0.799</td><td class='num'>0.92</td></tr>
+<tr><td><code>hybrid_rerank</code></td><td class='num'>84.9%</td><td class='num'>85.5%</td><td class='num'>0.844</td><td class='num'>0.842</td><td class='num'>3.61</td></tr>
+</tbody></table><div class='grid2' style='margin-top:18px'>
+<div><table><thead><tr><th colspan='5'>chapter_threshold (12 questions)</th></tr><tr><th>Retriever</th><th class='num'>R@5</th><th class='num'>R@10</th><th class='num'>MRR</th><th class='num'>nDCG@10</th></tr></thead><tbody>
+<tr><td><code>bm25</code></td><td class='num'>1.7%</td><td class='num'>7.2%</td><td class='num'>0.070</td><td class='num'>0.042</td></tr>
+<tr><td><code>dense_lsa</code></td><td class='num'>0.0%</td><td class='num'>0.0%</td><td class='num'>0.015</td><td class='num'>0.000</td></tr>
+<tr><td><code>hybrid_rrf</code></td><td class='num'>0.0%</td><td class='num'>1.7%</td><td class='num'>0.041</td><td class='num'>0.009</td></tr>
+<tr><td><code>hybrid_rerank</code></td><td class='num'>3.1%</td><td class='num'>7.2%</td><td class='num'>0.080</td><td class='num'>0.045</td></tr>
+</tbody></table></div>
+<div><table><thead><tr><th colspan='5'>collision (20 questions)</th></tr><tr><th>Retriever</th><th class='num'>R@5</th><th class='num'>R@10</th><th class='num'>MRR</th><th class='num'>nDCG@10</th></tr></thead><tbody>
+<tr><td><code>bm25</code></td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num'>0.900</td><td class='num'>0.919</td></tr>
+<tr><td><code>dense_lsa</code></td><td class='num'>55.0%</td><td class='num'>75.0%</td><td class='num'>0.671</td><td class='num'>0.580</td></tr>
+<tr><td><code>hybrid_rrf</code></td><td class='num'>90.0%</td><td class='num'>97.5%</td><td class='num'>0.863</td><td class='num'>0.841</td></tr>
+<tr><td><code>hybrid_rerank</code></td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num'>0.950</td><td class='num'>0.965</td></tr>
+</tbody></table></div>
+<div><table><thead><tr><th colspan='5'>fact (45 questions)</th></tr><tr><th>Retriever</th><th class='num'>R@5</th><th class='num'>R@10</th><th class='num'>MRR</th><th class='num'>nDCG@10</th></tr></thead><tbody>
+<tr><td><code>bm25</code></td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num'>1.000</td><td class='num'>1.000</td></tr>
+<tr><td><code>dense_lsa</code></td><td class='num'>97.8%</td><td class='num'>100.0%</td><td class='num'>0.958</td><td class='num'>0.968</td></tr>
+<tr><td><code>hybrid_rrf</code></td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num'>0.989</td><td class='num'>0.992</td></tr>
+<tr><td><code>hybrid_rerank</code></td><td class='num'>100.0%</td><td class='num'>100.0%</td><td class='num'>1.000</td><td class='num'>1.000</td></tr>
+</tbody></table></div>
+</div></section>
+<section><h2>LLM answer + judge eval</h2><p class='sub'>Model <code>qwen2.5-1.5b-instruct-q4_k_m</code> at <code>http://127.0.0.1:8080/v1</code> · 18 questions · top-5 chunks from hybrid_rerank · answers are graded twice: deterministically against the synthetic gold string and by the same model acting as judge.</p>
+<div class='cards'>
+<div class='card'><div class='big'>38.9%</div><div class='lbl'>Answer accuracy (deterministic grading)</div></div>
+<div class='card'><div class='big'>77.8%</div><div class='lbl'>LLM-judge accuracy</div><div class='note' style='color:var(--bad)'>false positives: 7 · false negatives: 0</div></div>
+<div class='card'><div class='big'>2101</div><div class='lbl'>Mean tokens per question (answer + judge)</div></div>
+<div class='card'><div class='big'>814 ms</div><div class='lbl'>Mean latency per question · $0.000000 at configured prices</div><div class='note'>total 37824 tokens · $0.0000</div></div>
+</div>
+<table style='margin-top:16px'><thead><tr><th>Question type</th><th class='num'>n</th><th class='num'>Answer acc.</th><th class='num'>Judge acc.</th><th class='num'>Judge FP</th><th class='num'>Gold retrieved</th><th class='num'>ms/q</th></tr></thead><tbody>
+<tr><td>chapter_threshold</td><td class='num'>4</td><td class='num'>0.0%</td><td class='num'>50.0%</td><td class='num'>2</td><td class='num'>0.0%</td><td class='num'>921</td></tr>
+<tr><td>collision</td><td class='num'>6</td><td class='num'>0.0%</td><td class='num'>83.3%</td><td class='num'>5</td><td class='num'>100.0%</td><td class='num'>903</td></tr>
+<tr><td>fact</td><td class='num'>8</td><td class='num'>87.5%</td><td class='num'>87.5%</td><td class='num'>0</td><td class='num'>100.0%</td><td class='num'>693</td></tr>
+</tbody></table>
+</section>
+<footer>docintel-eval-harness · synthetic corpus, deterministic seed · all metrics computed from measured runs</footer>
+</main></body></html>

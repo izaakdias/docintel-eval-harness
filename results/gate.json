@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "reasons": [],
+  "floors": {
+    "field_value_accuracy": 0.95,
+    "table_row_f1": 0.9,
+    "max_drop_vs_baseline": 0.02
+  },
+  "baseline_extractor": "v0_naive",
+  "candidate_extractor": "v1_grounded"
+}

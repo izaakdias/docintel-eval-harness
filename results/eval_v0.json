@@ -1,0 +1,3073 @@
+{
+  "extractor": "v0_naive",
+  "corpus": {
+    "docs": 15,
+    "gold_fields": 115,
+    "gold_table_rows": 80
+  },
+  "metrics": {
+    "field_value_accuracy": 0.6,
+    "field_grounded_accuracy": 0.0,
+    "table_row_f1": 0.6667,
+    "table_row_precision": 1.0,
+    "table_row_recall": 0.5,
+    "table_cell_accuracy": 0.5319,
+    "table_grounded_row_accuracy": 0.0,
+    "event_error_rate": 1.5846,
+    "latency_ms_mean": 68.35,
+    "ocr_docs": 0
+  },
+  "overall": {
+    "fields": {
+      "gold_fields": 115,
+      "correct_fields": 69,
+      "grounded_fields": 0,
+      "value_accuracy": 0.6,
+      "grounded_accuracy": 0.0,
+      "failures": {
+        "citation_not_in_source": 69,
+        "missed_field": 40,
+        "wrong_locator": 69,
+        "wrong_value_stale": 6
+      }
+    },
+    "tables": {
+      "gold_rows": 80,
+      "extracted_rows": 40,
+      "exact_rows": 40,
+      "row_precision": 1.0,
+      "row_recall": 0.5,
+      "row_f1": 0.6667,
+      "cell_accuracy": 0.5319,
+      "grounded_row_accuracy": 0.0,
+      "failures": {
+        "missed_row": 40,
+        "missed_table": 5,
+        "table_row_unverified": 40,
+        "table_row_wrong_locator": 40
+      }
+    },
+    "failures": {
+      "citation_not_in_source": 69,
+      "missed_field": 40,
+      "missed_row": 40,
+      "missed_table": 5,
+      "table_row_unverified": 40,
+      "table_row_wrong_locator": 40,
+      "wrong_locator": 69,
+      "wrong_value_stale": 6
+    }
+  },
+  "by_doc_type": {
+    "contract": {
+      "fields": {
+        "gold_fields": 40,
+        "correct_fields": 34,
+        "grounded_fields": 0,
+        "value_accuracy": 0.85,
+        "grounded_accuracy": 0.0,
+        "failures": {
+          "citation_not_in_source": 34,
+          "wrong_locator": 34,
+          "wrong_value_stale": 6
+        }
+      },
+      "tables": {
+        "gold_rows": 22,
+        "extracted_rows": 20,
+        "exact_rows": 20,
+        "row_precision": 1.0,
+        "row_recall": 0.9091,
+        "row_f1": 0.9524,
+        "cell_accuracy": 0.9091,
+        "grounded_row_accuracy": 0.0,
+        "failures": {
+          "missed_row": 2,
+          "table_row_unverified": 20,
+          "table_row_wrong_locator": 20
+        }
+      },
+      "docs": 5,
+      "latency_ms_mean": 87.52
+    },
+    "inspection_report": {
+      "fields": {
+        "gold_fields": 35,
+        "correct_fields": 35,
+        "grounded_fields": 0,
+        "value_accuracy": 1.0,
+        "grounded_accuracy": 0.0,
+        "failures": {
+          "citation_not_in_source": 35,
+          "wrong_locator": 35
+        }
+      },
+      "tables": {
+        "gold_rows": 38,
+        "extracted_rows": 20,
+        "exact_rows": 20,
+        "row_precision": 1.0,
+        "row_recall": 0.5263,
+        "row_f1": 0.6896,
+        "cell_accuracy": 0.5263,
+        "grounded_row_accuracy": 0.0,
+        "failures": {
+          "missed_row": 18,
+          "table_row_unverified": 20,
+          "table_row_wrong_locator": 20
+        }
+      },
+      "docs": 5,
+      "latency_ms_mean": 65.6
+    },
+    "scanned_form": {
+      "fields": {
+        "gold_fields": 40,
+        "correct_fields": 0,
+        "grounded_fields": 0,
+        "value_accuracy": 0.0,
+        "grounded_accuracy": 0.0,
+        "failures": {
+          "missed_field": 40
+        }
+      },
+      "tables": {
+        "gold_rows": 20,
+        "extracted_rows": 0,
+        "exact_rows": 0,
+        "row_precision": 0.0,
+        "row_recall": 0.0,
+        "row_f1": 0.0,
+        "cell_accuracy": 0.0,
+        "grounded_row_accuracy": 0.0,
+        "failures": {
+          "missed_row": 20,
+          "missed_table": 5
+        }
+      },
+      "docs": 5,
+      "latency_ms_mean": 51.94
+    }
+  },
+  "by_field": {
+    "contract": {
+      "contract_id": {
+        "n": 5,
+        "correct": 5,
+        "grounded": 0,
+        "accuracy": 1.0,
+        "failures": {
+          "citation_not_in_source": 5,
+          "wrong_locator": 5
+        }
+      },
+      "contract_value": {
+        "n": 5,
+        "correct": 2,
+        "grounded": 0,
+        "accuracy": 0.4,
+        "failures": {
+          "citation_not_in_source": 2,
+          "wrong_locator": 2,
+          "wrong_value_stale": 3
+        }
+      },
+      "currency": {
+        "n": 5,
+        "correct": 5,
+        "grounded": 0,
+        "accuracy": 1.0,
+        "failures": {
+          "citation_not_in_source": 5,
+          "wrong_locator": 5
+        }
+      },
+      "customer_name": {
+        "n": 5,
+        "correct": 5,
+        "grounded": 0,
+        "accuracy": 1.0,
+        "failures": {
+          "citation_not_in_source": 5,
+          "wrong_locator": 5
+        }
+      },
+      "effective_date": {
+        "n": 5,
+        "correct": 5,
+        "grounded": 0,
+        "accuracy": 1.0,
+        "failures": {
+          "citation_not_in_source": 5,
+          "wrong_locator": 5
+        }
+      },
+      "governing_law": {
+        "n": 5,
+        "correct": 4,
+        "grounded": 0,
+        "accuracy": 0.8,
+        "failures": {
+          "citation_not_in_source": 4,
+          "wrong_locator": 4,
+          "wrong_value_stale": 1
+        }
+      },
+      "termination_notice_days": {
+        "n": 5,
+        "correct": 3,
+        "grounded": 0,
+        "accuracy": 0.6,
+        "failures": {
+          "citation_not_in_source": 3,
+          "wrong_locator": 3,
+          "wrong_value_stale": 2
+        }
+      },
+      "vendor_name": {
+        "n": 5,
+        "correct": 5,
+        "grounded": 0,
+        "accuracy": 1.0,
+        "failures": {
+          "citation_not_in_source": 5,
+          "wrong_locator": 5
+        }
+      }
+    },
+    "inspection_report": {
+      "asset_id": {
+        "n": 5,
+        "correct": 5,
+        "grounded": 0,
+        "accuracy": 1.0,
+        "failures": {
+          "citation_not_in_source": 5,
+          "wrong_locator": 5
+        }
+      },
+      "asset_type": {
+        "n": 5,
+        "correct": 5,
+        "grounded": 0,
+        "accuracy": 1.0,
+        "failures": {
+          "citation_not_in_source": 5,
+          "wrong_locator": 5
+        }
+      },
+      "inspection_date": {
+        "n": 5,
+        "correct": 5,
+        "grounded": 0,
+        "accuracy": 1.0,
+        "failures": {
+          "citation_not_in_source": 5,
+          "wrong_locator": 5
+        }
+      },
+      "inspector": {
+        "n": 5,
+        "correct": 5,
+        "grounded": 0,
+        "accuracy": 1.0,
+        "failures": {
+          "citation_not_in_source": 5,
+          "wrong_locator": 5
+        }
+      },
+      "next_inspection_due": {
+        "n": 5,
+        "correct": 5,
+        "grounded": 0,
+        "accuracy": 1.0,
+        "failures": {
+          "citation_not_in_source": 5,
+          "wrong_locator": 5
+        }
+      },
+      "overall_grade": {
+        "n": 5,
+        "correct": 5,
+        "grounded": 0,
+        "accuracy": 1.0,
+        "failures": {
+          "citation_not_in_source": 5,
+          "wrong_locator": 5
+        }
+      },
+      "report_id": {
+        "n": 5,
+        "correct": 5,
+        "grounded": 0,
+        "accuracy": 1.0,
+        "failures": {
+          "citation_not_in_source": 5,
+          "wrong_locator": 5
+        }
+      }
+    },
+    "scanned_form": {
+      "amount_requested": {
+        "n": 5,
+        "correct": 0,
+        "grounded": 0,
+        "accuracy": 0.0,
+        "failures": {
+          "missed_field": 5
+        }
+      },
+      "applicant_name": {
+        "n": 5,
+        "correct": 0,
+        "grounded": 0,
+        "accuracy": 0.0,
+        "failures": {
+          "missed_field": 5
+        }
+      },
+      "category": {
+        "n": 5,
+        "correct": 0,
+        "grounded": 0,
+        "accuracy": 0.0,
+        "failures": {
+          "missed_field": 5
+        }
+      },
+      "currency": {
+        "n": 5,
+        "correct": 0,
+        "grounded": 0,
+        "accuracy": 0.0,
+        "failures": {
+          "missed_field": 5
+        }
+      },
+      "department": {
+        "n": 5,
+        "correct": 0,
+        "grounded": 0,
+        "accuracy": 0.0,
+        "failures": {
+          "missed_field": 5
+        }
+      },
+      "form_number": {
+        "n": 5,
+        "correct": 0,
+        "grounded": 0,
+        "accuracy": 0.0,
+        "failures": {
+          "missed_field": 5
+        }
+      },
+      "reference_code": {
+        "n": 5,
+        "correct": 0,
+        "grounded": 0,
+        "accuracy": 0.0,
+        "failures": {
+          "missed_field": 5
+        }
+      },
+      "submission_date": {
+        "n": 5,
+        "correct": 0,
+        "grounded": 0,
+        "accuracy": 0.0,
+        "failures": {
+          "missed_field": 5
+        }
+      }
+    }
+  },
+  "failures_by_doc_type": {
+    "contract": {
+      "citation_not_in_source": 34,
+      "missed_row": 2,
+      "table_row_unverified": 20,
+      "table_row_wrong_locator": 20,
+      "wrong_locator": 34,
+      "wrong_value_stale": 6
+    },
+    "inspection_report": {
+      "citation_not_in_source": 35,
+      "missed_row": 18,
+      "table_row_unverified": 20,
+      "table_row_wrong_locator": 20,
+      "wrong_locator": 35
+    },
+    "scanned_form": {
+      "missed_field": 40,
+      "missed_row": 20,
+      "missed_table": 5
+    }
+  },
+  "docs": [
+    {
+      "doc_id": "contract_01",
+      "doc_type": "contract",
+      "pages": 4,
+      "extractor": "v0_naive",
+      "latency_ms": 88.9,
+      "ocr_used": false,
+      "fields": {
+        "gold": 8,
+        "correct": 6,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 4,
+        "extracted_rows": 3,
+        "exact_rows": 3,
+        "correct_cells": 12,
+        "total_cells": 16
+      },
+      "failures": {
+        "citation_not_in_source": 6,
+        "missed_row": 1,
+        "table_row_unverified": 3,
+        "table_row_wrong_locator": 3,
+        "wrong_locator": 6,
+        "wrong_value_stale": 2
+      },
+      "field_details": [
+        {
+          "field": "contract_id",
+          "correct": true,
+          "grounded": false,
+          "got": "MSA-2026-1064",
+          "gold": "MSA-2026-1064",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "vendor_name",
+          "correct": true,
+          "grounded": false,
+          "got": "Northwind Systems Ltd",
+          "gold": "Northwind Systems Ltd",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "customer_name",
+          "correct": true,
+          "grounded": false,
+          "got": "Cascade Ports Corporation",
+          "gold": "Cascade Ports Corporation",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "effective_date",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-01-05",
+          "gold": "2026-01-05",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "governing_law",
+          "correct": true,
+          "grounded": false,
+          "got": "England and Wales",
+          "gold": "England and Wales",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "termination_notice_days",
+          "correct": false,
+          "grounded": false,
+          "got": "90",
+          "gold": "45",
+          "failures": [
+            "wrong_value_stale"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 3,
+          "gold_section": "7. Amendments",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "contract_value",
+          "correct": false,
+          "grounded": false,
+          "got": "127466.68",
+          "gold": "136446.36",
+          "failures": [
+            "wrong_value_stale"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 3,
+          "gold_section": "7. Amendments",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "currency",
+          "correct": true,
+          "grounded": false,
+          "got": "USD",
+          "gold": "USD",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        }
+      ],
+      "table_details": [
+        {
+          "table": "line_items",
+          "gold_rows": 4,
+          "extracted_rows": 3,
+          "exact_rows": 3,
+          "cell_accuracy": 0.75,
+          "failures": {
+            "missed_row": 1,
+            "table_row_unverified": 3,
+            "table_row_wrong_locator": 3
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "inspection_report_01",
+      "doc_type": "inspection_report",
+      "pages": 3,
+      "extractor": "v0_naive",
+      "latency_ms": 67.4,
+      "ocr_used": false,
+      "fields": {
+        "gold": 7,
+        "correct": 7,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 8,
+        "extracted_rows": 4,
+        "exact_rows": 4,
+        "correct_cells": 24,
+        "total_cells": 48
+      },
+      "failures": {
+        "citation_not_in_source": 7,
+        "missed_row": 4,
+        "table_row_unverified": 4,
+        "table_row_wrong_locator": 4,
+        "wrong_locator": 7
+      },
+      "field_details": [
+        {
+          "field": "report_id",
+          "correct": true,
+          "grounded": false,
+          "got": "IR-2026-1038",
+          "gold": "IR-2026-1038",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "asset_id",
+          "correct": true,
+          "grounded": false,
+          "got": "P-155",
+          "gold": "P-155",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "asset_type",
+          "correct": true,
+          "grounded": false,
+          "got": "Centrifugal Pump",
+          "gold": "Centrifugal Pump",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "inspection_date",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-02-08",
+          "gold": "2026-02-08",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "inspector",
+          "correct": true,
+          "grounded": false,
+          "got": "M. Okafor",
+          "gold": "M. Okafor",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "overall_grade",
+          "correct": true,
+          "grounded": false,
+          "got": "C",
+          "gold": "C",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "next_inspection_due",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-08-08",
+          "gold": "2026-08-08",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        }
+      ],
+      "table_details": [
+        {
+          "table": "findings",
+          "gold_rows": 8,
+          "extracted_rows": 4,
+          "exact_rows": 4,
+          "cell_accuracy": 0.5,
+          "failures": {
+            "missed_row": 4,
+            "table_row_unverified": 4,
+            "table_row_wrong_locator": 4
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "scanned_form_01",
+      "doc_type": "scanned_form",
+      "pages": 1,
+      "extractor": "v0_naive",
+      "latency_ms": 209.1,
+      "ocr_used": false,
+      "fields": {
+        "gold": 8,
+        "correct": 0,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 4,
+        "extracted_rows": 0,
+        "exact_rows": 0,
+        "correct_cells": 0,
+        "total_cells": 12
+      },
+      "failures": {
+        "missed_field": 8,
+        "missed_row": 4,
+        "missed_table": 1
+      },
+      "field_details": [
+        {
+          "field": "form_number",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "EXP-2026-1027",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "applicant_name",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Priya Nair",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "department",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Maintenance",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "submission_date",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "2026-03-25",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Travel",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "amount_requested",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "1098.26",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "currency",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "USD",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "reference_code",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "RF-4235-LM",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        }
+      ],
+      "table_details": [
+        {
+          "table": "expenses",
+          "gold_rows": 4,
+          "extracted_rows": 0,
+          "exact_rows": 0,
+          "cell_accuracy": 0.0,
+          "failures": {
+            "missed_row": 4,
+            "missed_table": 1
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "contract_02",
+      "doc_type": "contract",
+      "pages": 3,
+      "extractor": "v0_naive",
+      "latency_ms": 73.1,
+      "ocr_used": false,
+      "fields": {
+        "gold": 8,
+        "correct": 8,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 4,
+        "extracted_rows": 4,
+        "exact_rows": 4,
+        "correct_cells": 16,
+        "total_cells": 16
+      },
+      "failures": {
+        "citation_not_in_source": 8,
+        "table_row_unverified": 4,
+        "table_row_wrong_locator": 4,
+        "wrong_locator": 8
+      },
+      "field_details": [
+        {
+          "field": "contract_id",
+          "correct": true,
+          "grounded": false,
+          "got": "MSA-2026-1187",
+          "gold": "MSA-2026-1187",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "vendor_name",
+          "correct": true,
+          "grounded": false,
+          "got": "Meridian Controls GmbH",
+          "gold": "Meridian Controls GmbH",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "customer_name",
+          "correct": true,
+          "grounded": false,
+          "got": "Lumen Rail Holdings",
+          "gold": "Lumen Rail Holdings",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "effective_date",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-03-03",
+          "gold": "2026-03-03",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "governing_law",
+          "correct": true,
+          "grounded": false,
+          "got": "Singapore",
+          "gold": "Singapore",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "termination_notice_days",
+          "correct": true,
+          "grounded": false,
+          "got": "60",
+          "gold": "60",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "contract_value",
+          "correct": true,
+          "grounded": false,
+          "got": "90101.47",
+          "gold": "90101.47",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "currency",
+          "correct": true,
+          "grounded": false,
+          "got": "USD",
+          "gold": "USD",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        }
+      ],
+      "table_details": [
+        {
+          "table": "line_items",
+          "gold_rows": 4,
+          "extracted_rows": 4,
+          "exact_rows": 4,
+          "cell_accuracy": 1.0,
+          "failures": {
+            "table_row_unverified": 4,
+            "table_row_wrong_locator": 4
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "inspection_report_02",
+      "doc_type": "inspection_report",
+      "pages": 3,
+      "extractor": "v0_naive",
+      "latency_ms": 63.3,
+      "ocr_used": false,
+      "fields": {
+        "gold": 7,
+        "correct": 7,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 7,
+        "extracted_rows": 4,
+        "exact_rows": 4,
+        "correct_cells": 24,
+        "total_cells": 42
+      },
+      "failures": {
+        "citation_not_in_source": 7,
+        "missed_row": 3,
+        "table_row_unverified": 4,
+        "table_row_wrong_locator": 4,
+        "wrong_locator": 7
+      },
+      "field_details": [
+        {
+          "field": "report_id",
+          "correct": true,
+          "grounded": false,
+          "got": "IR-2026-1266",
+          "gold": "IR-2026-1266",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "asset_id",
+          "correct": true,
+          "grounded": false,
+          "got": "V-173",
+          "gold": "V-173",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "asset_type",
+          "correct": true,
+          "grounded": false,
+          "got": "Pressure Vessel",
+          "gold": "Pressure Vessel",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "inspection_date",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-04-16",
+          "gold": "2026-04-16",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "inspector",
+          "correct": true,
+          "grounded": false,
+          "got": "Dana Whitfield, P.E.",
+          "gold": "Dana Whitfield, P.E.",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "overall_grade",
+          "correct": true,
+          "grounded": false,
+          "got": "B",
+          "gold": "B",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "next_inspection_due",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-10-16",
+          "gold": "2026-10-16",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        }
+      ],
+      "table_details": [
+        {
+          "table": "findings",
+          "gold_rows": 7,
+          "extracted_rows": 4,
+          "exact_rows": 4,
+          "cell_accuracy": 0.5714,
+          "failures": {
+            "missed_row": 3,
+            "table_row_unverified": 4,
+            "table_row_wrong_locator": 4
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "scanned_form_02",
+      "doc_type": "scanned_form",
+      "pages": 1,
+      "extractor": "v0_naive",
+      "latency_ms": 12.9,
+      "ocr_used": false,
+      "fields": {
+        "gold": 8,
+        "correct": 0,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 4,
+        "extracted_rows": 0,
+        "exact_rows": 0,
+        "correct_cells": 0,
+        "total_cells": 12
+      },
+      "failures": {
+        "missed_field": 8,
+        "missed_row": 4,
+        "missed_table": 1
+      },
+      "field_details": [
+        {
+          "field": "form_number",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "EXP-2026-1240",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "applicant_name",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Tomas Oliveira",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "department",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Logistics",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "submission_date",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "2026-05-26",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Equipment",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "amount_requested",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "889.18",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "currency",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "USD",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "reference_code",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "RF-4488-QX",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        }
+      ],
+      "table_details": [
+        {
+          "table": "expenses",
+          "gold_rows": 4,
+          "extracted_rows": 0,
+          "exact_rows": 0,
+          "cell_accuracy": 0.0,
+          "failures": {
+            "missed_row": 4,
+            "missed_table": 1
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "contract_03",
+      "doc_type": "contract",
+      "pages": 3,
+      "extractor": "v0_naive",
+      "latency_ms": 116.1,
+      "ocr_used": false,
+      "fields": {
+        "gold": 8,
+        "correct": 6,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 5,
+        "extracted_rows": 5,
+        "exact_rows": 5,
+        "correct_cells": 20,
+        "total_cells": 20
+      },
+      "failures": {
+        "citation_not_in_source": 6,
+        "table_row_unverified": 5,
+        "table_row_wrong_locator": 5,
+        "wrong_locator": 6,
+        "wrong_value_stale": 2
+      },
+      "field_details": [
+        {
+          "field": "contract_id",
+          "correct": true,
+          "grounded": false,
+          "got": "MSA-2026-1389",
+          "gold": "MSA-2026-1389",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "vendor_name",
+          "correct": true,
+          "grounded": false,
+          "got": "Blue Harbor Analytics Inc.",
+          "gold": "Blue Harbor Analytics Inc.",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "customer_name",
+          "correct": true,
+          "grounded": false,
+          "got": "Kestrel Cold Chain Pty Ltd",
+          "gold": "Kestrel Cold Chain Pty Ltd",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "effective_date",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-05-09",
+          "gold": "2026-05-09",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "governing_law",
+          "correct": true,
+          "grounded": false,
+          "got": "State of Delaware",
+          "gold": "State of Delaware",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "termination_notice_days",
+          "correct": false,
+          "grounded": false,
+          "got": "60",
+          "gold": "45",
+          "failures": [
+            "wrong_value_stale"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 3,
+          "gold_section": "7. Amendments",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "contract_value",
+          "correct": false,
+          "grounded": false,
+          "got": "166367.47",
+          "gold": "171151.26",
+          "failures": [
+            "wrong_value_stale"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 3,
+          "gold_section": "7. Amendments",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "currency",
+          "correct": true,
+          "grounded": false,
+          "got": "USD",
+          "gold": "USD",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        }
+      ],
+      "table_details": [
+        {
+          "table": "line_items",
+          "gold_rows": 5,
+          "extracted_rows": 5,
+          "exact_rows": 5,
+          "cell_accuracy": 1.0,
+          "failures": {
+            "table_row_unverified": 5,
+            "table_row_wrong_locator": 5
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "inspection_report_03",
+      "doc_type": "inspection_report",
+      "pages": 3,
+      "extractor": "v0_naive",
+      "latency_ms": 64.8,
+      "ocr_used": false,
+      "fields": {
+        "gold": 7,
+        "correct": 7,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 8,
+        "extracted_rows": 4,
+        "exact_rows": 4,
+        "correct_cells": 24,
+        "total_cells": 48
+      },
+      "failures": {
+        "citation_not_in_source": 7,
+        "missed_row": 4,
+        "table_row_unverified": 4,
+        "table_row_wrong_locator": 4,
+        "wrong_locator": 7
+      },
+      "field_details": [
+        {
+          "field": "report_id",
+          "correct": true,
+          "grounded": false,
+          "got": "IR-2026-1470",
+          "gold": "IR-2026-1470",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "asset_id",
+          "correct": true,
+          "grounded": false,
+          "got": "T-180",
+          "gold": "T-180",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "asset_type",
+          "correct": true,
+          "grounded": false,
+          "got": "Storage Tank",
+          "gold": "Storage Tank",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "inspection_date",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-06-11",
+          "gold": "2026-06-11",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "inspector",
+          "correct": true,
+          "grounded": false,
+          "got": "L. Ferreira",
+          "gold": "L. Ferreira",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "overall_grade",
+          "correct": true,
+          "grounded": false,
+          "got": "B",
+          "gold": "B",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "next_inspection_due",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-12-11",
+          "gold": "2026-12-11",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        }
+      ],
+      "table_details": [
+        {
+          "table": "findings",
+          "gold_rows": 8,
+          "extracted_rows": 4,
+          "exact_rows": 4,
+          "cell_accuracy": 0.5,
+          "failures": {
+            "missed_row": 4,
+            "table_row_unverified": 4,
+            "table_row_wrong_locator": 4
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "scanned_form_03",
+      "doc_type": "scanned_form",
+      "pages": 1,
+      "extractor": "v0_naive",
+      "latency_ms": 12.2,
+      "ocr_used": false,
+      "fields": {
+        "gold": 8,
+        "correct": 0,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 4,
+        "extracted_rows": 0,
+        "exact_rows": 0,
+        "correct_cells": 0,
+        "total_cells": 12
+      },
+      "failures": {
+        "missed_field": 8,
+        "missed_row": 4,
+        "missed_table": 1
+      },
+      "field_details": [
+        {
+          "field": "form_number",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "EXP-2026-1462",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "applicant_name",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Elena Vasquez",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "department",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Training",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "submission_date",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "2026-07-11",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Training",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "amount_requested",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "883.03",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "currency",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "USD",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "reference_code",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "RF-9421-LM",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        }
+      ],
+      "table_details": [
+        {
+          "table": "expenses",
+          "gold_rows": 4,
+          "extracted_rows": 0,
+          "exact_rows": 0,
+          "cell_accuracy": 0.0,
+          "failures": {
+            "missed_row": 4,
+            "missed_table": 1
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "contract_04",
+      "doc_type": "contract",
+      "pages": 3,
+      "extractor": "v0_naive",
+      "latency_ms": 84.5,
+      "ocr_used": false,
+      "fields": {
+        "gold": 8,
+        "correct": 6,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 5,
+        "extracted_rows": 5,
+        "exact_rows": 5,
+        "correct_cells": 20,
+        "total_cells": 20
+      },
+      "failures": {
+        "citation_not_in_source": 6,
+        "table_row_unverified": 5,
+        "table_row_wrong_locator": 5,
+        "wrong_locator": 6,
+        "wrong_value_stale": 2
+      },
+      "field_details": [
+        {
+          "field": "contract_id",
+          "correct": true,
+          "grounded": false,
+          "got": "MSA-2026-1549",
+          "gold": "MSA-2026-1549",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "vendor_name",
+          "correct": true,
+          "grounded": false,
+          "got": "Calder Facilities Group Ltd",
+          "gold": "Calder Facilities Group Ltd",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "customer_name",
+          "correct": true,
+          "grounded": false,
+          "got": "Harborline Logistics S.A.",
+          "gold": "Harborline Logistics S.A.",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "effective_date",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-07-23",
+          "gold": "2026-07-23",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "governing_law",
+          "correct": false,
+          "grounded": false,
+          "got": "Ontario",
+          "gold": "Portugal",
+          "failures": [
+            "wrong_value_stale"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 3,
+          "gold_section": "7. Amendments",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "termination_notice_days",
+          "correct": true,
+          "grounded": false,
+          "got": "90",
+          "gold": "90",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "contract_value",
+          "correct": false,
+          "grounded": false,
+          "got": "171947.71",
+          "gold": "178803.68",
+          "failures": [
+            "wrong_value_stale"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 3,
+          "gold_section": "7. Amendments",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "currency",
+          "correct": true,
+          "grounded": false,
+          "got": "USD",
+          "gold": "USD",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        }
+      ],
+      "table_details": [
+        {
+          "table": "line_items",
+          "gold_rows": 5,
+          "extracted_rows": 5,
+          "exact_rows": 5,
+          "cell_accuracy": 1.0,
+          "failures": {
+            "table_row_unverified": 5,
+            "table_row_wrong_locator": 5
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "inspection_report_04",
+      "doc_type": "inspection_report",
+      "pages": 3,
+      "extractor": "v0_naive",
+      "latency_ms": 67.1,
+      "ocr_used": false,
+      "fields": {
+        "gold": 7,
+        "correct": 7,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 7,
+        "extracted_rows": 4,
+        "exact_rows": 4,
+        "correct_cells": 24,
+        "total_cells": 42
+      },
+      "failures": {
+        "citation_not_in_source": 7,
+        "missed_row": 3,
+        "table_row_unverified": 4,
+        "table_row_wrong_locator": 4,
+        "wrong_locator": 7
+      },
+      "field_details": [
+        {
+          "field": "report_id",
+          "correct": true,
+          "grounded": false,
+          "got": "IR-2026-1654",
+          "gold": "IR-2026-1654",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "asset_id",
+          "correct": true,
+          "grounded": false,
+          "got": "P-238",
+          "gold": "P-238",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "asset_type",
+          "correct": true,
+          "grounded": false,
+          "got": "Boiler Feed Pump",
+          "gold": "Boiler Feed Pump",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "inspection_date",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-08-18",
+          "gold": "2026-08-18",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "inspector",
+          "correct": true,
+          "grounded": false,
+          "got": "S. Nakamura",
+          "gold": "S. Nakamura",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "overall_grade",
+          "correct": true,
+          "grounded": false,
+          "got": "B",
+          "gold": "B",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "next_inspection_due",
+          "correct": true,
+          "grounded": false,
+          "got": "2027-02-18",
+          "gold": "2027-02-18",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        }
+      ],
+      "table_details": [
+        {
+          "table": "findings",
+          "gold_rows": 7,
+          "extracted_rows": 4,
+          "exact_rows": 4,
+          "cell_accuracy": 0.5714,
+          "failures": {
+            "missed_row": 3,
+            "table_row_unverified": 4,
+            "table_row_wrong_locator": 4
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "scanned_form_04",
+      "doc_type": "scanned_form",
+      "pages": 1,
+      "extractor": "v0_naive",
+      "latency_ms": 13.4,
+      "ocr_used": false,
+      "fields": {
+        "gold": 8,
+        "correct": 0,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 4,
+        "extracted_rows": 0,
+        "exact_rows": 0,
+        "correct_cells": 0,
+        "total_cells": 12
+      },
+      "failures": {
+        "missed_field": 8,
+        "missed_row": 4,
+        "missed_table": 1
+      },
+      "field_details": [
+        {
+          "field": "form_number",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "EXP-2026-1644",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "applicant_name",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Marcus Chen",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "department",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Procurement",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "submission_date",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "2026-09-15",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Supplies",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "amount_requested",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "873.51",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "currency",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "USD",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "reference_code",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "RF-2566-QX",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        }
+      ],
+      "table_details": [
+        {
+          "table": "expenses",
+          "gold_rows": 4,
+          "extracted_rows": 0,
+          "exact_rows": 0,
+          "cell_accuracy": 0.0,
+          "failures": {
+            "missed_row": 4,
+            "missed_table": 1
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "contract_05",
+      "doc_type": "contract",
+      "pages": 3,
+      "extractor": "v0_naive",
+      "latency_ms": 75.0,
+      "ocr_used": false,
+      "fields": {
+        "gold": 8,
+        "correct": 8,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 4,
+        "extracted_rows": 3,
+        "exact_rows": 3,
+        "correct_cells": 12,
+        "total_cells": 16
+      },
+      "failures": {
+        "citation_not_in_source": 8,
+        "missed_row": 1,
+        "table_row_unverified": 3,
+        "table_row_wrong_locator": 3,
+        "wrong_locator": 8
+      },
+      "field_details": [
+        {
+          "field": "contract_id",
+          "correct": true,
+          "grounded": false,
+          "got": "MSA-2026-1734",
+          "gold": "MSA-2026-1734",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "vendor_name",
+          "correct": true,
+          "grounded": false,
+          "got": "Helix Field Services LLC",
+          "gold": "Helix Field Services LLC",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "customer_name",
+          "correct": true,
+          "grounded": false,
+          "got": "Tidewater Freight Ltd",
+          "gold": "Tidewater Freight Ltd",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "effective_date",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-01-20",
+          "gold": "2026-01-20",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "governing_law",
+          "correct": true,
+          "grounded": false,
+          "got": "Portugal",
+          "gold": "Portugal",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "termination_notice_days",
+          "correct": true,
+          "grounded": false,
+          "got": "30",
+          "gold": "30",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "contract_value",
+          "correct": true,
+          "grounded": false,
+          "got": "66047.79",
+          "gold": "66047.79",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "currency",
+          "correct": true,
+          "grounded": false,
+          "got": "USD",
+          "gold": "USD",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Key Terms",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        }
+      ],
+      "table_details": [
+        {
+          "table": "line_items",
+          "gold_rows": 4,
+          "extracted_rows": 3,
+          "exact_rows": 3,
+          "cell_accuracy": 0.75,
+          "failures": {
+            "missed_row": 1,
+            "table_row_unverified": 3,
+            "table_row_wrong_locator": 3
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "inspection_report_05",
+      "doc_type": "inspection_report",
+      "pages": 3,
+      "extractor": "v0_naive",
+      "latency_ms": 65.4,
+      "ocr_used": false,
+      "fields": {
+        "gold": 7,
+        "correct": 7,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 8,
+        "extracted_rows": 4,
+        "exact_rows": 4,
+        "correct_cells": 24,
+        "total_cells": 48
+      },
+      "failures": {
+        "citation_not_in_source": 7,
+        "missed_row": 4,
+        "table_row_unverified": 4,
+        "table_row_wrong_locator": 4,
+        "wrong_locator": 7
+      },
+      "field_details": [
+        {
+          "field": "report_id",
+          "correct": true,
+          "grounded": false,
+          "got": "IR-2026-1890",
+          "gold": "IR-2026-1890",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "asset_id",
+          "correct": true,
+          "grounded": false,
+          "got": "C-240",
+          "gold": "C-240",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "asset_type",
+          "correct": true,
+          "grounded": false,
+          "got": "Cooling Water Pump",
+          "gold": "Cooling Water Pump",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "inspection_date",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-02-19",
+          "gold": "2026-02-19",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "inspector",
+          "correct": true,
+          "grounded": false,
+          "got": "A. Haddad",
+          "gold": "A. Haddad",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "overall_grade",
+          "correct": true,
+          "grounded": false,
+          "got": "B",
+          "gold": "B",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        },
+        {
+          "field": "next_inspection_due",
+          "correct": true,
+          "grounded": false,
+          "got": "2026-08-19",
+          "gold": "2026-08-19",
+          "failures": [
+            "citation_not_in_source",
+            "wrong_locator"
+          ],
+          "evidence_page": 1,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "1. Report Summary",
+          "status": "extracted",
+          "source_kind": "flat_regex"
+        }
+      ],
+      "table_details": [
+        {
+          "table": "findings",
+          "gold_rows": 8,
+          "extracted_rows": 4,
+          "exact_rows": 4,
+          "cell_accuracy": 0.5,
+          "failures": {
+            "missed_row": 4,
+            "table_row_unverified": 4,
+            "table_row_wrong_locator": 4
+          }
+        }
+      ]
+    },
+    {
+      "doc_id": "scanned_form_05",
+      "doc_type": "scanned_form",
+      "pages": 1,
+      "extractor": "v0_naive",
+      "latency_ms": 12.1,
+      "ocr_used": false,
+      "fields": {
+        "gold": 8,
+        "correct": 0,
+        "grounded": 0
+      },
+      "tables": {
+        "gold_rows": 4,
+        "extracted_rows": 0,
+        "exact_rows": 0,
+        "correct_cells": 0,
+        "total_cells": 12
+      },
+      "failures": {
+        "missed_field": 8,
+        "missed_row": 4,
+        "missed_table": 1
+      },
+      "field_details": [
+        {
+          "field": "form_number",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "EXP-2026-1834",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "applicant_name",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Aisha Bello",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "department",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Field Operations",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "submission_date",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "2026-04-07",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "category",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "Accommodation",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "amount_requested",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "663.42",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "currency",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "USD",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        },
+        {
+          "field": "reference_code",
+          "correct": false,
+          "grounded": false,
+          "got": null,
+          "gold": "RF-4910-QX",
+          "failures": [
+            "missed_field"
+          ],
+          "evidence_page": null,
+          "evidence_section": null,
+          "evidence_verified": null,
+          "gold_page": 1,
+          "gold_section": "EXPENSE REIMBURSEMENT FORM",
+          "status": "missing",
+          "source_kind": null
+        }
+      ],
+      "table_details": [
+        {
+          "table": "expenses",
+          "gold_rows": 4,
+          "extracted_rows": 0,
+          "exact_rows": 0,
+          "cell_accuracy": 0.0,
+          "failures": {
+            "missed_row": 4,
+            "missed_table": 1
+          }
+        }
+      ]
+    }
+  ],
+  "run": {
+    "ocr_requested": "none",
+    "ocr_backends": [
+      "none"
+    ],
+    "ocr_warmup_ms": 0.0,
+    "gate": false,
+    "doc_types": [
+      "contract",
+      "inspection_report",
+      "scanned_form"
+    ]
+  }
+}

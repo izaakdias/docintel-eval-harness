@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docintel-eval-harness"
+version = "0.1.0"
+description = "Offline document-intelligence eval harness: messy synthetic PDFs to evidence-grounded structured extraction, failure taxonomy, regression gates and a hybrid-RAG benchmark."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Izaak Dias" }]
+dependencies = [
+    "reportlab>=4.0",
+    "pypdf>=5.0",
+    "pdfplumber>=0.11",
+    "pypdfium2>=4.0",
+    "pillow>=10.0",
+    "numpy>=1.26",
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+macos = ["pyobjc-framework-Vision>=10.0", "pyobjc-framework-Quartz>=10.0"]
+ocr = ["pytesseract>=0.3"]
+
+[project.scripts]
+docintel = "docintel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
