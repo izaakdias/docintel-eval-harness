@@ -6,7 +6,7 @@ Everything runs locally with no API keys and no real data. The numbers below are
 
 ![Evaluation report preview](docs/report_preview.png)
 
-![Extraction scorecard](https://img.shields.io/badge/field%20value%20accuracy-60.0%25%20%E2%86%92%20100.0%25-1f4fd8) ![Grounded accuracy](https://img.shields.io/badge/grounded%20accuracy-0.0%25%20%E2%86%92%20100.0%25-0f7b52) ![Table row F1](https://img.shields.io/badge/table%20row%20F1-66.7%25%20%E2%86%92%2094.7%25-1f4fd8) ![Tests](https://img.shields.io/badge/tests-40%20passing-0f7b52)
+[![ci](https://github.com/izaakdias/docintel-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/izaakdias/docintel-eval-harness/actions/workflows/ci.yml) ![Extraction scorecard](https://img.shields.io/badge/field%20value%20accuracy-60.0%25%20%E2%86%92%20100.0%25-1f4fd8) ![Grounded accuracy](https://img.shields.io/badge/grounded%20accuracy-0.0%25%20%E2%86%92%20100.0%25-0f7b52) ![Table row F1](https://img.shields.io/badge/table%20row%20F1-66.7%25%20%E2%86%92%2094.7%25-1f4fd8) ![Tests](https://img.shields.io/badge/tests-40%20passing-0f7b52)
 
 ## The problem
 
